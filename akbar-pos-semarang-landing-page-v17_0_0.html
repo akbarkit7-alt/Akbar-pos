@@ -1,0 +1,4428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#134e4a" />
+  <title>Akbar POS Semarang — Kasir Jalan Tanpa Internet, Sekali Bayar</title>
+  <meta name="description" content="Aplikasi kasir toko yang tetap jalan tanpa internet, sekali bayar tanpa iuran bulanan untuk toko bahan kue, sembako, petshop, bengkel, &amp; kedai F&amp;B di Semarang. Cetak struk 58mm/80mm &amp; kelola stok repack." />
+  <link rel="canonical" href="https://akbarpos.pages.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://akbarpos.pages.dev/" />
+  <meta property="og:site_name" content="Akbar POS Semarang" />
+  <meta property="og:title" content="Akbar POS Semarang — Kasir Jalan Tanpa Internet, Sekali Bayar" />
+  <meta property="og:description" content="Aplikasi kasir UMKM di Semarang: tetap jalan tanpa internet, cetak struk 58mm/80mm, harga grosir bertingkat, potong stok repack, FEFO, &amp; pelunasan setelah terpasang." />
+  <meta property="og:image" content="https://akbarpos.pages.dev/og-preview-akbar-pos.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Akbar POS Semarang — Kasir Jalan Tanpa Internet" />
+  <meta name="twitter:description" content="Aplikasi kasir sekali bayar untuk toko &amp; UMKM di Semarang. Tetap jalan tanpa internet, cetak struk 58mm/80mm, dan garansi 30 hari." />
+  <meta name="twitter:image" content="https://akbarpos.pages.dev/og-preview-akbar-pos.png" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23134e4a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='800' font-size='28'%3EAP%3C/text%3E%3C/svg%3E" />
+
+  <!-- Structured Data: LocalBusiness, OfferCatalog & FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://akbarpos.pages.dev/#business",
+        "name": "Akbar POS Semarang",
+        "description": "Penyedia aplikasi kasir toko yang tetap jalan tanpa internet, sekali bayar tanpa iuran bulanan untuk UMKM di Semarang (toko bahan kue, sembako, petshop, bengkel, dan kedai F&B).",
+        "url": "https://akbarpos.pages.dev/",
+        "telephone": "+628812667490",
+        "priceRange": "Rp 499.000 - Rp 1.450.000",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Semarang",
+          "addressRegion": "Jawa Tengah",
+          "addressCountry": "ID"
+        },
+        "areaServed": [
+          "Semarang Barat", "Semarang Utara", "Semarang Tengah", "Semarang Selatan",
+          "Semarang Timur", "Ngaliyan", "Banyumanik", "Tembalang", "Pedurungan",
+          "Genuk", "Mijen", "Gunungpati", "Candisari", "Gajahmungkur", "Gayamsari", "Tugu"
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Paket Aplikasi Kasir Akbar POS Semarang",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Paket Mandiri",
+              "price": "499000",
+              "priceCurrency": "IDR",
+              "description": "Aplikasi Akbar POS penuh (jalan tanpa internet) untuk instalasi dan input produk mandiri."
+            },
+            {
+              "@type": "Offer",
+              "name": "Paket Terima Beres Semarang",
+              "price": "850000",
+              "priceCurrency": "IDR",
+              "description": "Aplikasi kasir termasuk bantu input produk awal, setting printer Bluetooth di Semarang, training kasir, dan garansi teknis 30 hari."
+            },
+            {
+              "@type": "Offer",
+              "name": "Paket Custom / F&B QR",
+              "price": "1450000",
+              "priceCurrency": "IDR",
+              "description": "Penyesuaian alur kasir khusus atau kedai F&B dengan opsi QR Meja/Self-Order."
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "HP atau tablet Android minimal versi berapa agar aplikasi berjalan lancar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Direkomendasikan menggunakan HP atau tablet Android minimal versi 9.0 (Pie) ke atas dengan RAM minimal 3 GB dan browser Google Chrome versi terbaru. Layar 6 inci ke atas sudah nyaman dipakai, sementara tablet 8-11 inci memberikan tampilan katalog lebih lega."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Printer Bluetooth apa saja yang kompatibel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mendukung printer struk Bluetooth standar ukuran kertas 58mm maupun 80mm seperti Eppos, Panda, VSC, BellaV, Codeshop, atau Blueprint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bisa dipakai di HP dan tablet sekaligus (2 perangkat dalam 1 toko)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bisa. Karena berjalan tanpa internet/server bulanan, setiap perangkat menyimpan data di browser masing-masing. Anda bisa memakainya di 1 meja kasir utama dan 1 perangkat cek owner dengan pemindahan data manual via file backup JSON."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana cara backup & restore data jika ganti HP/tablet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buka menu Pengaturan/Backup di dalam aplikasi lalu tekan Export Backup JSON atau CSV dan simpan ke Google Drive atau WhatsApp pribadi. Di perangkat baru, buka menu Backup dan pilih Import File JSON untuk memulihkan seluruh daftar barang, stok, kasbon, dan riwayat transaksi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Berapa lama proses pemasangan & setting di toko?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instalasi aplikasi dan penyambungan printer Bluetooth memakan waktu sekitar 45 - 90 menit di lokasi toko, termasuk simulasi transaksi bersama kasir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah mendukung pencatatan pembayaran QRIS & transfer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya. Kasir dapat memilih metode bayar Tunai, QRIS, Transfer, atau Kasbon sehingga rekap omzet tunai vs non-tunai di akhir shift terpisah otomatis menggunakan kode/standee QRIS statis milik toko sendiri."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-subtle: #f6f8fa;
+      --bg-muted: #eef2f5;
+      --bg-dark: #0f172a;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --primary: #134e4a;
+      --primary-hover: #0f3d3a;
+      --primary-soft: #f0fdfa;
+      --primary-border: #99f6e4;
+      --accent: #c2410c;
+      --accent-hover: #9a3412;
+      --accent-soft: #fff7ed;
+      --accent-border: #fed7aa;
+      --r-sm: 8px;
+      --r-md: 12px;
+      --r-lg: 16px;
+      --r-pill: 999px;
+      --shadow-focal: 0 18px 40px rgba(15, 23, 42, 0.09);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    ::selection {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      min-height: 100vh;
+      font-size: 0.94rem;
+      background: var(--bg-page);
+      color: var(--text-main);
+      padding-top: var(--safe-top);
+      padding-bottom: calc(80px + var(--safe-bottom));
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .wa-card :focus-visible {
+      outline: 3px solid #2dd4bf;
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      background: var(--bg-dark);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--r-sm);
+      z-index: 9999;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, select, input {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
+    #sUnit,
+    #slSub,
+    #slTotal,
+    .roi-metric-val,
+    .tier-price,
+    .pm-item-price,
+    .pm-receipt,
+    .pm-stat-val,
+    .pm-change-val {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Top Strip - 1 line on mobile */
+    .top-strip {
+      background: var(--bg-dark);
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      padding: 7px 0;
+    }
+
+    .top-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-strip strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .top-strip-right {
+      flex-shrink: 0;
+    }
+
+    .live-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: var(--r-pill);
+      background: #2dd4bf;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    /* Sticky Header - Fixed overflow on mobile */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+      gap: 12px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--r-sm);
+      background: var(--primary);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.92rem;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 0.94rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-body);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 1.15rem;
+      font-weight: 700;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px 16px;
+    }
+
+    .mobile-drawer.open {
+      display: grid;
+      gap: 8px;
+    }
+
+    .mobile-drawer a {
+      padding: 10px 14px;
+      border-radius: var(--r-sm);
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background: var(--bg-subtle);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--r-sm);
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-accent:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      padding: 6px 2px;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section - Tighter so CTA is visible above the fold on mobile */
+    .hero {
+      padding: 36px 0 36px;
+      background: var(--bg-page);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.02fr;
+      grid-template-areas:
+        "intro device"
+        "summary device";
+      gap: 16px 40px;
+      align-items: start;
+    }
+
+    .hero-top-block {
+      grid-area: intro;
+    }
+
+    .device-frame {
+      grid-area: device;
+    }
+
+    .hero-summary-line {
+      grid-area: summary;
+    }
+
+    .hero-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .hero-location::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: var(--r-pill);
+      background: var(--primary);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.65rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      color: var(--text-body);
+      margin-bottom: 12px;
+      max-width: 530px;
+    }
+
+    .offline-explainer {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      background: var(--primary-soft);
+      border-left: 3px solid var(--primary);
+      padding: 9px 12px;
+      border-radius: 0 var(--r-sm) var(--r-sm) 0;
+      margin-bottom: 16px;
+      max-width: 530px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+    }
+
+    .hero-summary-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-body);
+      font-weight: 500;
+    }
+
+    .hero-summary-line span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .check-icon {
+      display: inline-grid;
+      place-items: center;
+      width: 18px;
+      height: 18px;
+      border-radius: var(--r-pill);
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Visual 4-Step Micro Guide Strip */
+    .micro-guide {
+      background: var(--primary-soft);
+      border-top: 1px solid var(--primary-border);
+      border-bottom: 1px solid var(--primary-border);
+      padding: 12px 0;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .micro-guide-title {
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .micro-guide-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .mg-step {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-page);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--r-sm);
+      padding: 7px 10px;
+      font-size: 0.86rem;
+    }
+
+    .mg-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: var(--r-pill);
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.8rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* Device Frame Simulator */
+    .device-frame {
+      background: #1e293b;
+      border-radius: var(--r-lg);
+      padding: 10px;
+      box-shadow: var(--shadow-focal);
+      border: 1px solid #334155;
+      width: 100%;
+    }
+
+    .device-bezel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2px 6px 8px;
+      color: #cbd5e1;
+      font-size: 0.84rem;
+    }
+
+    .device-camera {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    .device-camera::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: var(--r-pill);
+      background: #475569;
+    }
+
+    .device-status {
+      color: #5eead4;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .device-screen {
+      background: var(--bg-page);
+      border-radius: var(--r-md);
+      padding: 14px;
+      color: var(--text-main);
+    }
+
+    .screen-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .screen-head strong {
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .screen-head span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .biz-pills {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: var(--r-sm);
+      margin-bottom: 12px;
+    }
+
+    .biz-pill {
+      min-height: 36px;
+      padding: 5px 4px;
+      border-radius: var(--r-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .biz-pill.active {
+      background: var(--bg-page);
+      color: var(--primary);
+      font-weight: 700;
+      border: 1px solid var(--border);
+    }
+
+    .pos-register-area {
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .pos-item-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .pos-item-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .pos-item-rule {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .counter {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .counter button {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 1.05rem;
+      display: grid;
+      place-items: center;
+    }
+
+    .counter button:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .counter span {
+      min-width: 24px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .pos-meta-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      padding: 2px 0;
+      gap: 8px;
+    }
+
+    .pos-meta-line span:first-child {
+      color: var(--text-muted);
+    }
+
+    .pos-meta-line span:last-child {
+      font-weight: 700;
+      color: var(--primary);
+      text-align: right;
+    }
+
+    .receipt-printer-slot {
+      background: var(--bg-subtle);
+      border-top: 3px solid #334155;
+      border-radius: 0 0 var(--r-sm) var(--r-sm);
+      padding: 10px 12px;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--text-main);
+      margin-bottom: 12px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .receipt-printer-slot.printed {
+      background: var(--primary-soft);
+      transform: translateY(3px);
+    }
+
+    .rc-c { text-align: center; }
+    .rc-b { font-weight: 700; }
+    .rc-hr { border-top: 1px dashed #94a3b8; margin: 5px 0; }
+    .rc-r { display: flex; justify-content: space-between; gap: 8px; }
+    .rc-r span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .rc-r span:last-child { flex-shrink: 0; }
+
+    .screen-actions {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 8px;
+    }
+
+    /* Full-Width Proof Bar */
+    .proof-bar {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+
+    .proof-bar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .proof-bar-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .proof-bar-num {
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .proof-bar-desc {
+      font-size: 0.88rem;
+      color: var(--text-body);
+    }
+
+    /* Sections */
+    section {
+      padding: 58px 0;
+    }
+
+    section.alt {
+      background: var(--bg-subtle);
+    }
+
+    .sec-head {
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .sec-kicker {
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: clamp(1.42rem, 2.5vw, 1.95rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+
+    .sec-lead {
+      font-size: 0.94rem;
+      color: var(--text-body);
+    }
+
+    /* Compact 5 Module Grid */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .app-card {
+      grid-column: span 2;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .app-card:nth-child(4),
+    .app-card:nth-child(5) {
+      grid-column: span 3;
+    }
+
+    .app-module-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .app-card h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .app-card p {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      margin-bottom: 8px;
+    }
+
+    .app-highlights {
+      list-style: none;
+      display: grid;
+      gap: 4px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .app-highlights li::before {
+      content: "✓ ";
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .app-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Differentiator Feature Strip */
+    .diff-strip {
+      background: var(--bg-page);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--r-md);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .diff-strip-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .diff-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .diff-item h4 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .diff-item p {
+      font-size: 0.84rem;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    /* Visual Media Gallery (Real Proof Slots) */
+    .media-proof-box {
+      background: var(--bg-subtle);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--r-md);
+      padding: 18px;
+      margin-bottom: 24px;
+    }
+
+    .media-proof-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .media-proof-head strong {
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .media-proof-head span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .media-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .media-slot {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 14px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      min-height: 130px;
+    }
+
+    .media-slot-icon {
+      font-size: 1.35rem;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--r-pill);
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+    }
+
+    .media-slot strong {
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .media-slot small {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .custom-trial-banner {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--r-md);
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .custom-trial-banner h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .custom-trial-banner p {
+      font-size: 0.9rem;
+      color: var(--text-body);
+      max-width: 660px;
+    }
+
+    /* Visual Showcase */
+    .visual-showcase {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .capture-frame {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background: var(--bg-subtle);
+    }
+
+    .capture-frame svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .capture-caption {
+      padding: 10px 14px;
+      background: var(--bg-page);
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .showcase-copy h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .showcase-copy p {
+      font-size: 0.9rem;
+      color: var(--text-body);
+      margin-bottom: 12px;
+    }
+
+    .hw-check-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      margin-bottom: 12px;
+    }
+
+    .hw-check-list li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .hw-check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .honest-caption {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Scenario Grid */
+    .scenarios-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .scenario-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .scenario-tag {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .scenario-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .scenario-card p {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      margin-bottom: 10px;
+    }
+
+    .scenario-outcome {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--primary);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Comparison Table */
+    .table-scroll-hint {
+      display: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .table-wrap {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 0.9rem;
+    }
+
+    caption {
+      text-align: left;
+      padding: 12px 18px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+    }
+
+    th, td {
+      padding: 13px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-body);
+      font-weight: 700;
+    }
+
+    th.col-pos {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    td.col-key {
+      font-weight: 700;
+      width: 22%;
+    }
+
+    td.col-manual {
+      color: var(--text-muted);
+      width: 37%;
+    }
+
+    td.col-pos {
+      background: rgba(240, 253, 250, 0.4);
+      width: 41%;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* 4 Steps */
+    .steps-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .step-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 18px;
+    }
+
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--r-sm);
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .step-box h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .step-box p {
+      font-size: 0.88rem;
+      color: var(--text-body);
+    }
+
+    /* Savings Calculator */
+    .roi-panel {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 22px;
+      margin-bottom: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .roi-controls label {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .roi-controls input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      height: 34px;
+      margin-bottom: 4px;
+    }
+
+    .roi-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .roi-preset-btn {
+      min-height: 36px;
+      padding: 5px 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .roi-preset-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .roi-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      line-height: 1.45;
+    }
+
+    .roi-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .roi-metric {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 14px;
+    }
+
+    .roi-metric.accent-metric {
+      border-color: var(--primary-border);
+      background: var(--primary-soft);
+    }
+
+    .roi-metric-label {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .roi-metric-val {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .roi-metric.accent-metric .roi-metric-val {
+      color: var(--primary);
+    }
+
+    .roi-metric-sub {
+      font-size: 0.82rem;
+      color: var(--text-body);
+      margin-top: 3px;
+    }
+
+    /* Pricing Grid */
+    .pricing-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .tier-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tier-card.popular {
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow-focal);
+    }
+
+    .pop-pill {
+      display: inline-block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 3px 10px;
+      border-radius: var(--r-pill);
+      margin-bottom: 8px;
+    }
+
+    .tier-title {
+      font-size: 1.14rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .tier-price {
+      font-size: 1.64rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    .tier-price span {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .tier-daily {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border-radius: var(--r-sm);
+      padding: 5px 10px;
+      margin: 6px 0 10px;
+      display: inline-block;
+    }
+
+    .tier-fit {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tier-list {
+      list-style: none;
+      display: grid;
+      gap: 7px;
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+
+    .tier-list li::before {
+      content: "✓ ";
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .tier-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tier-pay-line {
+      font-size: 0.86rem;
+      color: var(--text-body);
+    }
+
+    .backup-notice {
+      margin-top: 18px;
+      padding: 13px 16px;
+      background: var(--primary-soft);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 var(--r-sm) var(--r-sm) 0;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .hw-disclaimer {
+      margin-top: 12px;
+      padding: 13px 16px;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--r-sm) var(--r-sm) 0;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    /* Policies Accordion */
+    .policy-accordion {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      gap: 10px;
+    }
+
+    .policy-accordion-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    details {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 14px 18px;
+    }
+
+    details[open] {
+      border-color: var(--primary);
+    }
+
+    summary {
+      list-style: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      min-height: 32px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-ans {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-body);
+    }
+
+    .faq-ans ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 4px;
+      margin-top: 4px;
+    }
+
+    /* WA Section */
+    .wa-card {
+      background: var(--bg-dark);
+      color: #f8fafc;
+      border-radius: var(--r-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-focal);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .wa-card.pulse-focus {
+      box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.45), var(--shadow-focal);
+    }
+
+    .wa-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .wa-card h2 {
+      font-size: clamp(1.6rem, 2.9vw, 2.2rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .wa-card p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .wa-sla-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(45, 212, 191, 0.14);
+      color: #5eead4;
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      padding: 6px 12px;
+      border-radius: var(--r-pill);
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .wa-meta {
+      display: grid;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .wa-form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .field {
+      margin-bottom: 10px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      margin-bottom: 4px;
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: #1e293b;
+      color: #ffffff;
+      font-size: 0.92rem;
+    }
+
+    .field input::placeholder {
+      color: #94a3b8;
+    }
+
+    .wa-preview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.86rem;
+      color: #cbd5e1;
+    }
+
+    .copy-wa-btn {
+      min-height: 36px;
+      padding: 4px 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .copy-wa-btn:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .wa-msg-preview {
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      padding: 10px 12px;
+      border-left: 3px solid #2dd4bf;
+      background: rgba(255, 255, 255, 0.06);
+      margin-bottom: 14px;
+      white-space: pre-line;
+    }
+
+    .noscript-wa {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: #fef3c7;
+      color: #0f172a;
+      border: 1px solid #f59e0b;
+      border-radius: var(--r-sm);
+      font-size: 0.88rem;
+    }
+
+    .noscript-wa a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    footer {
+      padding: 22px 0 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border-strong);
+      padding: 10px 14px calc(10px + var(--safe-bottom));
+      gap: 10px;
+    }
+
+    /* Post-Demo Toast Banner - Properly hidden when inactive */
+    .toast-banner {
+      display: none;
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      z-index: 90;
+      background: var(--bg-dark);
+      color: #ffffff;
+      border: 1px solid #334155;
+      border-radius: var(--r-md);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-focal);
+      align-items: center;
+      gap: 12px;
+      width: min(560px, calc(100vw - 24px));
+    }
+
+    .toast-banner.show {
+      display: flex;
+    }
+
+    .toast-text {
+      font-size: 0.9rem;
+      line-height: 1.4;
+      flex: 1;
+    }
+
+    .toast-close {
+      min-width: 38px;
+      min-height: 38px;
+      color: #94a3b8;
+      font-size: 1rem;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Accessible Multi-Tab POS Simulation Modal (13-14px text minimum) */
+    .pos-modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(4px);
+      padding: 12px;
+      overflow-y: auto;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pos-modal-backdrop.open {
+      display: flex;
+    }
+
+    .pos-modal {
+      width: 100%;
+      max-width: 1060px;
+      background: var(--bg-subtle);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-focal);
+      display: flex;
+      flex-direction: column;
+      max-height: 92vh;
+      position: relative;
+      font-size: 14px;
+    }
+
+    .pm-topbar {
+      padding: 12px 16px;
+      color: #ffffff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-dark);
+    }
+
+    .pm-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pm-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--r-sm);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      color: #ffffff;
+      background: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .pm-title {
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.25;
+    }
+
+    .pm-sub {
+      font-size: 13px;
+      color: #5eead4;
+      font-weight: 600;
+    }
+
+    .pm-close {
+      min-height: 40px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: var(--r-sm);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .pm-close:hover {
+      background: var(--accent);
+    }
+
+    .pm-switcher {
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .pm-sw-btn {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: var(--r-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--bg-subtle);
+      color: var(--text-body);
+      white-space: nowrap;
+      scroll-snap-align: start;
+    }
+
+    .pm-sw-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    /* Multi-Tab App Bar inside Modal */
+    .pm-app-tabs {
+      background: var(--bg-muted);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 8px 16px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+
+    .pm-app-tab {
+      min-height: 40px;
+      padding: 7px 14px;
+      border-radius: var(--r-sm);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-body);
+      background: transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .pm-app-tab.active {
+      background: var(--bg-page);
+      color: var(--primary);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+
+    .pm-tab-pill {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      padding: 1px 7px;
+      border-radius: var(--r-pill);
+    }
+
+    .pm-scroll-area {
+      overflow-y: auto;
+      flex: 1;
+      padding: 14px 16px;
+    }
+
+    .pm-view {
+      display: none;
+    }
+
+    .pm-view.active {
+      display: block;
+    }
+
+    .pm-body {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 16px;
+    }
+
+    .pm-panel {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 16px;
+    }
+
+    .pm-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .pm-panel-title {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .pm-search-bar {
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .pm-tier-group {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 3px;
+      border-radius: var(--r-sm);
+      gap: 4px;
+    }
+
+    .pm-tier-btn {
+      min-height: 36px;
+      padding: 5px 11px;
+      border-radius: var(--r-sm);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .pm-tier-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .pm-prod-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .pm-item-btn {
+      text-align: left;
+      min-height: 92px;
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 12px;
+      background: var(--bg-page);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .pm-item-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .pm-item-cat {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .pm-item-name {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    .pm-item-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13.5px;
+      gap: 6px;
+    }
+
+    .pm-item-price {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .pm-item-stock {
+      font-size: 13px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      padding: 2px 7px;
+      border-radius: var(--r-sm);
+    }
+
+    .pm-cart-list {
+      display: grid;
+      gap: 8px;
+      max-height: 170px;
+      overflow-y: auto;
+      margin-bottom: 12px;
+    }
+
+    .pm-cart-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-subtle);
+      padding: 8px 10px;
+      border-radius: var(--r-sm);
+      font-size: 13.5px;
+    }
+
+    .pm-qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pm-qty-ctrl button {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--r-sm);
+      background: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      font-weight: 700;
+      font-size: 16px;
+      display: grid;
+      place-items: center;
+    }
+
+    .pm-pay-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .pm-pay-btn {
+      min-height: 40px;
+      padding: 7px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .pm-pay-btn.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Cash Tendered & Change Box */
+    .pm-cash-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+
+    .pm-cash-quick {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .pm-quick-btn {
+      min-height: 36px;
+      padding: 4px 10px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .pm-quick-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pm-cash-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+
+    .pm-cash-row input {
+      width: 140px;
+      min-height: 38px;
+      padding: 5px 10px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-weight: 700;
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .pm-change-line {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .pm-receipt {
+      background: var(--bg-subtle);
+      border: 1px dashed #94a3b8;
+      border-radius: var(--r-sm);
+      padding: 12px;
+      font-family: var(--mono);
+      font-size: 13px;
+      margin-bottom: 12px;
+      color: var(--text-main);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .pm-receipt.printed {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      transform: translateY(2px);
+    }
+
+    .pm-completed-box {
+      display: none;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--r-sm);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .pm-completed-box.show {
+      display: block;
+    }
+
+    .pm-completed-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .pm-completed-desc {
+      font-size: 13px;
+      color: var(--text-body);
+      margin-bottom: 10px;
+    }
+
+    .pm-footer-btns {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 8px;
+    }
+
+    /* Secondary Tabs inside Modal */
+    .pm-sub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .pm-stat-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .pm-stat-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 14px;
+    }
+
+    .pm-stat-lbl {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .pm-stat-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .pm-list-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+      padding: 16px;
+    }
+
+    .pm-list-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+
+    .pm-list-row:last-child {
+      border-bottom: none;
+    }
+
+    /* Mobile Sticky Cart Jump Bar inside Modal */
+    .pm-mobile-bar {
+      display: none;
+      background: var(--bg-dark);
+      color: #ffffff;
+      padding: 10px 16px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .receipt-printer-slot,
+      .pm-receipt,
+      .wa-card {
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+
+    @media (max-width: 920px) {
+      .hero {
+        padding: 20px 0 28px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "intro"
+          "device"
+          "summary";
+        gap: 20px;
+      }
+      .micro-guide-steps,
+      .diff-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .proof-bar-grid,
+      .visual-showcase,
+      .scenarios-grid,
+      .roi-panel,
+      .pricing-3,
+      .wa-grid,
+      .pm-body,
+      .pm-sub-grid,
+      .media-grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .pm-stat-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pm-mobile-bar.visible {
+        display: flex;
+      }
+      .catalog-grid {
+        grid-template-columns: 1fr;
+      }
+      .app-card,
+      .app-card:nth-child(4),
+      .app-card:nth-child(5) {
+        grid-column: span 1;
+      }
+      .steps-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .table-scroll-hint {
+        display: block;
+      }
+      .nav-links,
+      .brand-sub,
+      .header-cta-desktop,
+      .top-strip-right {
+        display: none;
+      }
+      .menu-toggle {
+        display: grid;
+      }
+      .mobile-cta {
+        display: grid;
+        grid-template-columns: 1fr 1.35fr;
+      }
+      .toast-banner {
+        bottom: calc(82px + var(--safe-bottom));
+      }
+      section {
+        padding: 40px 0;
+      }
+      .wa-card {
+        padding: 24px 18px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .micro-guide-steps,
+      .diff-grid,
+      .steps-4,
+      .roi-metrics,
+      .form-row-2,
+      .pm-prod-grid,
+      .pm-footer-btns,
+      .screen-actions {
+        grid-template-columns: 1fr;
+      }
+      .biz-pills {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .toast-banner {
+        flex-wrap: wrap;
+        bottom: calc(86px + var(--safe-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#demo-app" class="skip-link">Langsung ke demo</a>
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div><span class="live-dot"></span><strong>Akbar POS Semarang</strong> — Kasir Tanpa Internet • Sekali Bayar</div>
+      <div class="top-strip-right">Balas WA &lt; 15 Menit (<strong>08.00 – 21.00 WIB</strong>) • Lunas Setelah Terpasang</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">AP</span>
+        <div>
+          <div class="brand-title">AKBAR POS SEMARANG</div>
+          <div class="brand-sub">Jalan Tanpa Internet • Sekali Bayar</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#demo-app">5 Simulasi Modul</a>
+        <a href="#uji-perangkat">Tampilan &amp; Uji</a>
+        <a href="#dampak-toko">Solusi Toko</a>
+        <a href="#alur">Alur Pasang</a>
+        <a href="#paket">Kalkulator &amp; Paket</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka Menu">☰</button>
+        <a href="#konsultasi" class="btn btn-accent header-cta-desktop" onclick="trackEvent('click_whatsapp_header')">Chat WhatsApp</a>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Navigasi Mobile">
+      <a href="#simulasi" onclick="closeDrawer()">Simulator Kasir</a>
+      <a href="#demo-app" onclick="closeDrawer()">5 Simulasi Modul</a>
+      <a href="#uji-perangkat" onclick="closeDrawer()">Tampilan &amp; Uji Perangkat</a>
+      <a href="#dampak-toko" onclick="closeDrawer()">Solusi Harian Toko</a>
+      <a href="#alur" onclick="closeDrawer()">Alur Pemasangan</a>
+      <a href="#paket" onclick="closeDrawer()">Kalkulator &amp; Paket</a>
+      <a href="#faq" onclick="closeDrawer()">FAQ &amp; Garansi</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-top-block">
+          <div class="hero-location">Khusus Toko &amp; UMKM di Semarang • Jalan Tanpa Internet</div>
+          <h1 id="hero-heading">
+            Kasir Toko <em>Tetap Jalan Tanpa Internet</em>, Sekali Bayar Tanpa Iuran Bulanan
+          </h1>
+          <p class="hero-lead">
+            Untuk toko bahan kue, sembako, petshop, bengkel, &amp; kedai F&amp;B di Semarang. Cetak struk Bluetooth 58mm/80mm, atur harga grosir, potong stok repack, &amp; catat kasbon langsung di HP atau tablet Android.
+          </p>
+          <div class="offline-explainer">
+            <strong>Tetap jalan tanpa Wi-Fi/kuota:</strong> transaksi, hitung stok, dan cetak struk Bluetooth lancar walau internet mati. Internet hanya dipakai jika Anda ingin kirim nota ke WhatsApp.
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#konsultasi" class="btn btn-accent" onclick="trackEvent('click_whatsapp_hero')">Chat WhatsApp / Jadwal Demo</a>
+            <button type="button" class="text-link" onclick="openAppDemo(mode, this)">Atau coba simulasi 4-tab →</button>
+          </div>
+        </div>
+
+        <!-- Device Frame Simulator -->
+        <div class="device-frame" id="simulasi">
+          <div class="device-bezel-top">
+            <div class="device-camera">Tablet Kasir Android • Layar Utama</div>
+            <div class="device-status">● OFFLINE READY</div>
+          </div>
+
+          <div class="device-screen">
+            <div class="screen-head">
+              <strong>Pratinjau Cepat Kasir &amp; Struk</strong>
+              <span>Pilih sektor &amp; ubah qty</span>
+            </div>
+
+            <div class="biz-pills">
+              <button type="button" class="biz-pill active" onclick="pickMode('kue', this)">Bahan Kue</button>
+              <button type="button" class="biz-pill" onclick="pickMode('sembako', this)">Sembako</button>
+              <button type="button" class="biz-pill" onclick="pickMode('petshop', this)">Petshop</button>
+              <button type="button" class="biz-pill" onclick="pickMode('bengkel', this)">Bengkel</button>
+              <button type="button" class="biz-pill" onclick="pickMode('fnb', this)">Kedai F&amp;B</button>
+            </div>
+
+            <div class="pos-register-area">
+              <div class="pos-item-bar">
+                <div>
+                  <div class="pos-item-name" id="sProd">Tepung Terigu Repack 1 kg</div>
+                  <div class="pos-item-rule" id="sRule">Eceran 1–4 pack • Grosir mulai 5 pack</div>
+                </div>
+                <div class="counter">
+                  <button type="button" onclick="changeQty(-1)" aria-label="Kurangi jumlah">−</button>
+                  <span id="sQty">1</span>
+                  <button type="button" onclick="changeQty(1)" aria-label="Tambah jumlah">+</button>
+                </div>
+              </div>
+
+              <div class="pos-meta-line">
+                <span>Harga Satuan Aktif</span>
+                <span id="sUnit" aria-live="polite">Rp 11.500 / pack (Eceran)</span>
+              </div>
+              <div class="pos-meta-line">
+                <span>Potongan Stok</span>
+                <span id="sStock">-1 pack (-1 kg stok karung)</span>
+              </div>
+            </div>
+
+            <div class="receipt-printer-slot" id="heroSlip" aria-label="Output Struk Thermal">
+              <div class="rc-c rc-b">AKBAR POS — NOTA TRANSAKSI</div>
+              <div class="rc-c" id="slStore">TOKO BAHAN KUE &amp; PLASTIK • SEMARANG</div>
+              <div class="rc-hr"></div>
+              <div class="rc-r">
+                <span id="slItem">Tepung Terigu Repack x1</span>
+                <span id="slSub">Rp 11.500</span>
+              </div>
+              <div class="rc-r">
+                <span id="slTier">Harga: Eceran</span>
+                <span id="slStok">Stok: -1 pack</span>
+              </div>
+              <div class="rc-hr"></div>
+              <div class="rc-r rc-b">
+                <span>TOTAL BAYAR</span>
+                <span id="slTotal" aria-live="polite">Rp 11.500</span>
+              </div>
+            </div>
+
+            <div class="screen-actions">
+              <button type="button" class="btn btn-accent btn-sm" onclick="pulsePrintHero()">Bayar &amp; Cetak Struk</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openAppDemo(mode, this)">Buka Demo Lengkap</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-summary-line">
+          <span><i class="check-icon">✓</i> Transaksi &amp; cetak struk tanpa internet</span>
+          <span><i class="check-icon">✓</i> Potong stok repack &amp; harga grosir</span>
+          <span><i class="check-icon">✓</i> Backup file JSON/CSV milik toko</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual 4-Step Self-Serve Micro Guide -->
+    <div class="micro-guide">
+      <div class="container">
+        <div class="micro-guide-title">Cara uji simulasi POS dalam 1 menit:</div>
+        <div class="micro-guide-steps">
+          <div class="mg-step"><span class="mg-badge">1</span><span>Pilih sektor &amp; buka <strong>Demo Lengkap</strong></span></div>
+          <div class="mg-step"><span class="mg-badge">2</span><span>Jajal <strong>Kasir + Kembalian</strong></span></div>
+          <div class="mg-step"><span class="mg-badge">3</span><span>Cek tab <strong>Stok, Kasbon &amp; Tutup Kas</strong></span></div>
+          <div class="mg-step"><span class="mg-badge">4</span><span><strong>Chat WA</strong> untuk uji printer di toko</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Width Proof Bar -->
+    <div class="proof-bar">
+      <div class="container proof-bar-grid">
+        <div class="proof-bar-item">
+          <div class="proof-bar-num">5 Modul</div>
+          <div class="proof-bar-desc">Bahan Kue, Sembako, Petshop, Bengkel &amp; Kedai F&amp;B</div>
+        </div>
+        <div class="proof-bar-item">
+          <div class="proof-bar-num">Bayar Akhir</div>
+          <div class="proof-bar-desc">Tanpa DP — lunas setelah terpasang &amp; uji cetak berhasil</div>
+        </div>
+        <div class="proof-bar-item">
+          <div class="proof-bar-num">Garansi 30 Hari</div>
+          <div class="proof-bar-desc">Perbaikan error gratis 30 hari; dukungan lanjut per kasus</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 Interactive Cashier Module Simulations -->
+    <section id="demo-app" aria-labelledby="heading-demo-app">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">5 Simulasi Modul Kasir Interaktif</div>
+          <h2 id="heading-demo-app">Jajal Kasir, Potong Stok Repack, Kasbon &amp; Tutup Kas Tiap Usaha</h2>
+          <p class="sec-lead">
+            Ketuk <strong>Buka Demo 4-Tab</strong> pada sektor usaha di bawah untuk mencoba alur kasir, kembalian tunai, pecah stok karung/repack, buku kasbon, dan rekap tutup kas.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="app-card">
+            <div>
+              <div class="app-module-label">Modul 01 • Bahan Kue &amp; Plastik</div>
+              <h3>Bahan Kue &amp; Plastik</h3>
+              <p>Eceran, repack karung/timbang curah, dan harga grosir otomatis.</p>
+              <ul class="app-highlights">
+                <li>Potong stok karung/dus ke repack</li>
+                <li>Harga bertingkat ecer vs grosir</li>
+              </ul>
+            </div>
+            <div class="app-actions">
+              <button type="button" onclick="openAppDemo('kue', this)" class="btn btn-primary btn-sm">Buka Demo 4-Tab</button>
+              <a href="#konsultasi" class="text-link" onclick="selectBizAndScroll('Toko Bahan Kue & Plastik'); trackEvent('click_whatsapp_card', {module:'kue'})">Chat WA →</a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-module-label">Modul 02 • Sembako &amp; Grosir</div>
+              <h3>Sembako &amp; Grosir</h3>
+              <p>3 mode harga (Ecer, Warung, Grosir) cepat dalam satu layar kasir.</p>
+              <ul class="app-highlights">
+                <li>Switch cepat Ecer / Warung / Grosir</li>
+                <li>Buku piutang &amp; rekap tutup kas</li>
+              </ul>
+            </div>
+            <div class="app-actions">
+              <button type="button" onclick="openAppDemo('sembako', this)" class="btn btn-primary btn-sm">Buka Demo 4-Tab</button>
+              <a href="#konsultasi" class="text-link" onclick="selectBizAndScroll('Toko Kelontong / Sembako'); trackEvent('click_whatsapp_card', {module:'sembako'})">Chat WA →</a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-module-label">Modul 03 • Petshop &amp; Grooming</div>
+              <h3>Pet Shop &amp; Grooming</h3>
+              <p>Gabung penjualan pakan sak/repack dengan jasa grooming dalam 1 nota.</p>
+              <ul class="app-highlights">
+                <li>Potong stok sak pakan otomatis</li>
+                <li>Input paket grooming &amp; aksesoris</li>
+              </ul>
+            </div>
+            <div class="app-actions">
+              <button type="button" onclick="openAppDemo('petshop', this)" class="btn btn-primary btn-sm">Buka Demo 4-Tab</button>
+              <a href="#konsultasi" class="text-link" onclick="selectBizAndScroll('Petshop & Pakan Hewan'); trackEvent('click_whatsapp_card', {module:'petshop'})">Chat WA →</a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-module-label">Modul 04 • Bengkel &amp; Servis</div>
+              <h3>Bengkel &amp; Service</h3>
+              <p>Sparepart, oli, biaya jasa mekanik, serta harga Umum, Rekanan, dan Ojol.</p>
+              <ul class="app-highlights">
+                <li>Gabung sparepart + jasa servis dalam 1 nota</li>
+                <li>Bundling servis cepat &amp; pantau stok part</li>
+              </ul>
+            </div>
+            <div class="app-actions">
+              <button type="button" onclick="openAppDemo('bengkel', this)" class="btn btn-primary btn-sm">Buka Demo 4-Tab</button>
+              <a href="#konsultasi" class="text-link" onclick="selectBizAndScroll('Bengkel Motor / Sparepart'); trackEvent('click_whatsapp_card', {module:'bengkel'})">Chat WA →</a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div>
+              <div class="app-module-label">Modul 05 • Coffee Shop &amp; F&amp;B</div>
+              <h3>Coffee Shop &amp; Barista</h3>
+              <p>Pembeda harga Dine-in, Takeaway, dan Ojol beserta antrean dapur/barista.</p>
+              <ul class="app-highlights">
+                <li>Antrean pesanan &amp; cetak struk dapur</li>
+                <li>Opsi Self-Order / QR Meja di Paket Custom</li>
+              </ul>
+            </div>
+            <div class="app-actions">
+              <button type="button" onclick="openAppDemo('fnb', this)" class="btn btn-primary btn-sm">Buka Demo 4-Tab</button>
+              <a href="#konsultasi" class="text-link" onclick="selectBizAndScroll('Kedai / Kafe F&B'); trackEvent('click_whatsapp_card', {module:'fnb'})">Chat WA →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Differentiator Features Strip -->
+        <div class="diff-strip">
+          <div class="diff-strip-title">Fitur Pembeda untuk Toko Fisik (Tersedia Sesuai Modul Usaha):</div>
+          <div class="diff-grid">
+            <div class="diff-item">
+              <h4>1. Timbang Curah / Desimal</h4>
+              <p>Input qty fleksibel (mis. 0,25 kg / 250 gram) dengan potongan stok otomatis dari kemasan karung besar.</p>
+            </div>
+            <div class="diff-item">
+              <h4>2. Peringatan Kedaluwarsa (FEFO)</h4>
+              <p>Catat tanggal kedaluwarsa per barang agar stok yang paling dekat habis masa simpannya dijual lebih dulu.</p>
+            </div>
+            <div class="diff-item">
+              <h4>3. Catatan Hutang Supplier</h4>
+              <p>Pantau tagihan kulakan ke distributor/supplier lengkap dengan tanggal jatuh tempo &amp; status lunas.</p>
+            </div>
+            <div class="diff-item">
+              <h4>4. Riwayat Perubahan (Audit Log)</h4>
+              <p>Rekam perubahan harga, koreksi stok, dan pembatalan transaksi agar pemilik toko mudah mengawasi kasir.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Media Proof Gallery (Placeholder for Real Photo / Video Assets) -->
+        <div class="media-proof-box">
+          <div class="media-proof-head">
+            <strong>Dokumentasi Asli Perangkat &amp; Struk Tercetak</strong>
+            <span>Slot siap diisi foto &amp; video asli tanpa testimoni fiktif</span>
+          </div>
+          <div class="media-grid-3">
+            <div class="media-slot">
+              <div class="media-slot-icon">IMG</div>
+              <strong>Foto Layar Tablet Asli</strong>
+              <small>Akan menampilkan tangkapan layar aplikasi di tablet kasir Redmi Pad (offline mode).</small>
+            </div>
+            <div class="media-slot">
+              <div class="media-slot-icon">58</div>
+              <strong>Foto Struk Kertas Tercetak</strong>
+              <small>Akan menampilkan hasil cetak kertas thermal 58mm dari printer Bluetooth.</small>
+            </div>
+            <div class="media-slot">
+              <div class="media-slot-icon">▶</div>
+              <strong>Video Demo 30 Detik</strong>
+              <small>Alur cepat: pilih barang → hitung kembalian → cetak struk Bluetooth.</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Width Custom Trial Banner -->
+        <div class="custom-trial-banner">
+          <div>
+            <h3>Uji Langsung Pakai 10–15 Data Barang Toko Anda</h3>
+            <p>Kami masukkan contoh produk toko Anda ke file aplikasi utuh dan uji cetak langsung ke printer Bluetooth di toko (Semarang) atau online sebelum Anda memutuskan.</p>
+          </div>
+          <a href="#konsultasi" class="btn btn-accent" onclick="pickPlan('Cek Demo Terlebih Dahulu'); trackEvent('click_whatsapp_banner')">Jadwalkan Uji Demo Gratis</a>
+        </div>
+
+        <!-- Visual Showcase -->
+        <div class="visual-showcase" id="uji-perangkat">
+          <div class="capture-frame">
+            <svg viewBox="0 0 680 410" role="img" aria-label="Ilustrasi Tampilan Layar Kasir Tablet Akbar POS dan Unit Printer Struk Bluetooth 58mm">
+              <rect width="680" height="410" fill="#eef2f5" />
+              <rect x="20" y="22" width="445" height="330" rx="16" fill="#0f172a" />
+              <circle cx="242" cy="34" r="3.5" fill="#475569" />
+              <rect x="32" y="46" width="421" height="292" rx="8" fill="#ffffff" />
+              <rect x="32" y="46" width="421" height="36" rx="8" fill="#134e4a" />
+              <rect x="32" y="68" width="421" height="14" fill="#134e4a" />
+              <text x="46" y="69" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">AKBAR POS — Bahan Kue &amp; Plastik</text>
+              <rect x="345" y="54" width="96" height="20" rx="10" fill="#0f3d3a" />
+              <circle cx="357" cy="64" r="3.5" fill="#2dd4bf" />
+              <text x="366" y="68" fill="#99f6e4" font-family="sans-serif" font-size="10" font-weight="700">TANPA WIFI</text>
+              <rect x="32" y="82" width="421" height="28" fill="#f6f8fa" />
+              <rect x="42" y="87" width="64" height="19" rx="4" fill="#134e4a" />
+              <text x="58" y="100" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="700">Kasir</text>
+              <text x="118" y="100" fill="#475569" font-family="sans-serif" font-size="10" font-weight="600">Stok &amp; Repack</text>
+              <text x="202" y="100" fill="#475569" font-family="sans-serif" font-size="10" font-weight="600">Kasbon</text>
+              <text x="252" y="100" fill="#475569" font-family="sans-serif" font-size="10" font-weight="600">Tutup Kas</text>
+              <text x="316" y="100" fill="#475569" font-family="sans-serif" font-size="10" font-weight="600">Backup JSON</text>
+              <rect x="42" y="120" width="122" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+              <text x="50" y="137" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">Terigu Repack 1kg</text>
+              <text x="50" y="152" fill="#134e4a" font-family="sans-serif" font-size="11" font-weight="800">Rp 10.500</text>
+              <text x="50" y="167" fill="#64748b" font-family="sans-serif" font-size="9">Stok: 48 pack</text>
+              <rect x="172" y="120" width="122" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+              <text x="180" y="137" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">Gula Halus 500g</text>
+              <text x="180" y="152" fill="#134e4a" font-family="sans-serif" font-size="11" font-weight="800">Rp 9.000</text>
+              <text x="180" y="167" fill="#64748b" font-family="sans-serif" font-size="9">Stok: 34 bks</text>
+              <rect x="42" y="186" width="122" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+              <text x="50" y="203" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">Plastik OPP 12x12</text>
+              <text x="50" y="218" fill="#134e4a" font-family="sans-serif" font-size="11" font-weight="800">Rp 7.000</text>
+              <text x="50" y="233" fill="#64748b" font-family="sans-serif" font-size="9">Stok: 65 pak</text>
+              <rect x="172" y="186" width="122" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+              <text x="180" y="203" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">Mentega Repack</text>
+              <text x="180" y="218" fill="#134e4a" font-family="sans-serif" font-size="11" font-weight="800">Rp 8.500</text>
+              <text x="180" y="233" fill="#64748b" font-family="sans-serif" font-size="9">Stok: 32 bks</text>
+              <rect x="304" y="120" width="138" height="206" rx="6" fill="#f6f8fa" stroke="#cbd5e1" />
+              <text x="314" y="138" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">Keranjang (Grosir)</text>
+              <line x1="314" y1="145" x2="432" y2="145" stroke="#cbd5e1" />
+              <text x="314" y="162" fill="#334155" font-family="sans-serif" font-size="10">Terigu 1kg x5</text>
+              <text x="386" y="162" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">52.500</text>
+              <text x="314" y="180" fill="#334155" font-family="sans-serif" font-size="10">Gula 500g x2</text>
+              <text x="386" y="180" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">18.000</text>
+              <line x1="314" y1="245" x2="432" y2="245" stroke="#cbd5e1" />
+              <text x="314" y="264" fill="#0f172a" font-family="sans-serif" font-size="10" font-weight="700">TOTAL</text>
+              <text x="372" y="264" fill="#134e4a" font-family="sans-serif" font-size="11" font-weight="800">Rp 70.500</text>
+              <rect x="314" y="278" width="118" height="34" rx="6" fill="#c2410c" />
+              <text x="333" y="299" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="700">Cetak Struk BT</text>
+              <rect x="490" y="168" width="168" height="184" rx="14" fill="#1e293b" />
+              <rect x="508" y="184" width="132" height="14" rx="4" fill="#0f172a" />
+              <circle cx="628" cy="216" r="4.5" fill="#2dd4bf" />
+              <text x="510" y="220" fill="#cbd5e1" font-family="sans-serif" font-size="10" font-weight="700">PRINTER 58MM BT</text>
+              <rect x="514" y="42" width="120" height="146" rx="3" fill="#ffffff" stroke="#cbd5e1" />
+              <text x="536" y="62" fill="#0f172a" font-family="monospace" font-size="9" font-weight="700">TOKO BAHAN KUE</text>
+              <text x="532" y="75" fill="#475569" font-family="monospace" font-size="8">SEMARANG • OFFLINE</text>
+              <line x1="522" y1="83" x2="626" y2="83" stroke="#94a3b8" stroke-dasharray="3,2" />
+              <text x="524" y="98" fill="#0f172a" font-family="monospace" font-size="8.5">Terigu x5  52.500</text>
+              <text x="524" y="113" fill="#0f172a" font-family="monospace" font-size="8.5">Gula x2    18.000</text>
+              <line x1="522" y1="123" x2="626" y2="123" stroke="#94a3b8" stroke-dasharray="3,2" />
+              <text x="524" y="139" fill="#0f172a" font-family="monospace" font-size="9" font-weight="700">TOTAL   Rp 70.500</text>
+              <text x="534" y="156" fill="#134e4a" font-family="monospace" font-size="8" font-weight="700">LUNAS • TUNAI</text>
+            </svg>
+            <div class="capture-caption">
+              <span><strong>Arsitektur Tampilan:</strong> Layar Kasir Tablet + Printer Bluetooth 58mm</span>
+              <span>Koneksi Bluetooth standar tanpa Wi-Fi</span>
+            </div>
+          </div>
+
+          <div class="showcase-copy">
+            <h3>Lingkungan Uji Perangkat &amp; Riset Alur Toko Semarang</h3>
+            <p>
+              Setiap modul diuji pada perangkat Android dan printer struk Bluetooth riil dengan skenario transaksi harian UMKM di Semarang Barat &amp; Semarang Utara:
+            </p>
+            <ul class="hw-check-list">
+              <li><strong>Perangkat Uji:</strong> Tablet Android (Redmi Pad 10.6") &amp; smartphone Android 6.1–6.7" dalam mode pesawat (tanpa koneksi internet).</li>
+              <li><strong>Printer Uji:</strong> Printer struk Bluetooth 58mm &amp; 80mm standar untuk kecepatan cetak &amp; kerapian kolom angka.</li>
+              <li><strong>Skenario Lapangan:</strong> Pecah karung ke repack, timbang curah, peringatan kedaluwarsa (FEFO), &amp; buku kasbon.</li>
+            </ul>
+            <div class="honest-caption">
+              Dokumentasi foto pemasangan dan testimoni pemilik toko akan ditampilkan setelah persetujuan publikasi dari toko mitra tahap awal—kami tidak menampilkan testimoni maupun angka pengguna fiktif.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dampak-toko" class="alt" aria-labelledby="heading-dampak-toko">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Solusi Harian di Toko</div>
+          <h2 id="heading-dampak-toko">6 Masalah Sehari-Hari di Toko &amp; Cara Akbar POS Menanganinya</h2>
+        </div>
+
+        <div class="scenarios-grid">
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Bahan Kue &amp; Plastik</div>
+              <h3>Karung Repack Habis Tanpa Ketahuan</h3>
+              <p>Terigu, gula halus, atau plastik kemasan sering dibagi eceran. Tanpa catatan potong stok yang rapi, pembeli antre namun barang ternyata kosong.</p>
+            </div>
+            <div class="scenario-outcome">Potongan stok kemasan repack langsung mengurangi stok induk saat transaksi.</div>
+          </article>
+
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Sembako &amp; Kelontong</div>
+              <h3>Salah Sebut Harga Ecer vs. Grosir</h3>
+              <p>Pembeli ambil satuan lalu menambah jadi lusinan atau karton. Menebak batas harga grosir di kepala membuat margin tipis atau pembeli komplain.</p>
+            </div>
+            <div class="scenario-outcome">Switch mode harga Ecer, Warung, atau Grosir diterapkan konsisten ke keranjang.</div>
+          </article>
+
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Kasbon &amp; Supplier</div>
+              <h3>Bon Kertas Terselip &amp; Lupa Jatuh Tempo</h3>
+              <p>Pelanggan langganan ambil barang dulu bayar belakangan, atau lupa tanggal bayar tagihan kulakan ke distributor.</p>
+            </div>
+            <div class="scenario-outcome">Buku piutang pelanggan &amp; catatan hutang supplier tersimpan rapi dengan status lunas.</div>
+          </article>
+
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Petshop &amp; Bengkel</div>
+              <h3>Antre Panjang Saat Campur Jasa &amp; Barang</h3>
+              <p>Jam pulang kerja ramai pembeli pakan atau servis ringan motor. Menghitung campuran sparepart, oli, dan jasa pakai kalkulator rawan keliru.</p>
+            </div>
+            <div class="scenario-outcome">Total barang, biaya jasa, kembalian, dan struk keluar dalam hitungan detik.</div>
+          </article>
+
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Kontrol Toko</div>
+              <h3>Kasir Akses Menu Sensitif Tanpa Pengawasan</h3>
+              <p>Pemilik toko tidak selalu di meja kasir sepanjang hari, sementara perubahan harga modal atau hapus transaksi perlu dibatasi.</p>
+            </div>
+            <div class="scenario-outcome">PIN Owner &amp; riwayat perubahan (audit log) mencatat aktivitas sensitif.</div>
+          </article>
+
+          <article class="scenario-card">
+            <div>
+              <div class="scenario-tag">Tutup Toko &amp; Arsip</div>
+              <h3>Rekap Tutup Toko Larut Malam</h3>
+              <p>Menjumlahkan catatan harian satu per satu membuat tutup toko molor, ditambah khawatir data hilang bila HP atau tablet bermasalah.</p>
+            </div>
+            <div class="scenario-outcome">Ringkasan omzet harian otomatis + backup file JSON/CSV kapan saja.</div>
+          </article>
+        </div>
+
+        <div class="table-scroll-hint" aria-hidden="true">← Geser tabel ke samping untuk melihat perbandingan lengkap →</div>
+        <div class="table-wrap">
+          <table>
+            <caption>Perbandingan Operasional: Catatan Buku / Kalkulator vs. Akbar POS Semarang</caption>
+            <thead>
+              <tr>
+                <th>Aspek</th>
+                <th>Catatan Buku / Kalkulator</th>
+                <th class="col-pos">Akbar POS Semarang</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-key">Koneksi</td>
+                <td class="col-manual">Bebas internet, tapi hitung manual rawan salah saat pembeli ramai.</td>
+                <td class="col-pos"><strong>Tetap Jalan Tanpa Internet:</strong> transaksi, hitung harga, stok, &amp; cetak struk Bluetooth lancar walau internet mati.</td>
+              </tr>
+              <tr>
+                <td class="col-key">Grosir &amp; Repack</td>
+                <td class="col-manual">Rawan lupa harga grosir atau salah potong stok karung/repack.</td>
+                <td class="col-pos"><strong>Terukur:</strong> switch cepat harga ecer/grosir, timbang curah, serta potong stok sesuai unit kemasan.</td>
+              </tr>
+              <tr>
+                <td class="col-key">Kasbon &amp; Kontrol</td>
+                <td class="col-manual">Bon kertas sering terselip atau sulit membatasi akses kasir.</td>
+                <td class="col-pos"><strong>Terstruktur:</strong> catat kasbon, hutang supplier, peringatan kedaluwarsa (FEFO), &amp; PIN Owner.</td>
+              </tr>
+              <tr>
+                <td class="col-key">Biaya &amp; Data</td>
+                <td class="col-manual">Rekap akhir hari/bulan harus dijumlahkan ulang manual.</td>
+                <td class="col-pos"><strong>Sekali Bayar + Backup CSV/JSON:</strong> tanpa iuran bulanan, data tersimpan di browser perangkat &amp; perlu backup rutin.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="alur" aria-labelledby="heading-alur">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Alur Kerja Jelas</div>
+          <h2 id="heading-alur">4 Langkah dari Cek Demo sampai Siap Pakai</h2>
+        </div>
+
+        <div class="steps-4">
+          <div class="step-box">
+            <div class="step-num">1</div>
+            <h3>Cek Kebutuhan</h3>
+            <p>Sampaikan jenis toko, kecamatan di Semarang, perkiraan jumlah item, dan HP/tablet atau printer Bluetooth yang dimiliki.</p>
+          </div>
+          <div class="step-box">
+            <div class="step-num">2</div>
+            <h3>Lihat Demo Penuh</h3>
+            <p>Uji coba file aplikasi penuh, alur grosir/repack, dan cetak struk 58mm/80mm langsung.</p>
+          </div>
+          <div class="step-box">
+            <div class="step-num">3</div>
+            <h3>Pasang &amp; Latih</h3>
+            <p>Aplikasi dipasang, data awal ditata, dan kasir/admin didampingi sampai terbiasa mengoperasikan.</p>
+          </div>
+          <div class="step-box">
+            <div class="step-num">4</div>
+            <h3>Lunas &amp; Garansi</h3>
+            <p>Pelunasan setelah terpasang &amp; uji cetak berhasil, lengkap dengan garansi teknis 30 hari.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paket" class="alt" aria-labelledby="heading-paket">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Perbandingan Biaya &amp; Paket</div>
+          <h2 id="heading-paket">Hitung Penghematan vs. Aplikasi Kasir Berlangganan Bulanan</h2>
+          <p class="sec-lead">
+            Geser estimasi iuran bulanan aplikasi kasir lain untuk melihat kapan biaya sekali bayar Akbar POS balik modal.
+          </p>
+        </div>
+
+        <!-- Savings / ROI Calculator (added Rp 50rb option + honest note) -->
+        <div class="roi-panel" aria-label="Kalkulator Hemat Biaya Kasir">
+          <div class="roi-controls">
+            <label for="subRange">Simulasi Iuran Aplikasi Kasir Lain: <span id="subMonthlyText" style="color:var(--primary);">Rp 150.000 / bulan</span></label>
+            <input type="range" id="subRange" min="50000" max="350000" step="25000" value="150000" oninput="calcSavings()" />
+            <div style="font-size:0.88rem;color:var(--text-muted);">Dibandingkan dengan <strong>Paket Terima Beres Semarang (Rp 850.000 sekali bayar)</strong>:</div>
+            <div class="roi-presets">
+              <button type="button" class="roi-preset-btn" onclick="setSubRate(50000, this)">Rp 50rb/bln</button>
+              <button type="button" class="roi-preset-btn" onclick="setSubRate(100000, this)">Rp 100rb/bln</button>
+              <button type="button" class="roi-preset-btn active" onclick="setSubRate(150000, this)">Rp 150rb/bln</button>
+              <button type="button" class="roi-preset-btn" onclick="setSubRate(250000, this)">Rp 250rb/bln</button>
+            </div>
+            <p class="roi-note">
+              <strong>Catatan pembanding:</strong> Aplikasi kasir berlangganan bulanan umumnya sudah termasuk update otomatis, server cloud, dan sinkronisasi multi-cabang real-time. Akbar POS cocok untuk toko yang mengutamakan <strong>bebas iuran bulanan &amp; tetap jalan tanpa internet</strong>.
+            </p>
+          </div>
+
+          <div class="roi-metrics">
+            <div class="roi-metric">
+              <div class="roi-metric-label">Estimasi Balik Modal</div>
+              <div class="roi-metric-val" id="roiBreakEven">Bulan ke-6</div>
+              <div class="roi-metric-sub">Setelahnya 0 biaya rutin</div>
+            </div>
+            <div class="roi-metric accent-metric">
+              <div class="roi-metric-label">Hemat di Tahun ke-1</div>
+              <div class="roi-metric-val" id="roiSave1Yr">Rp 950.000</div>
+              <div class="roi-metric-sub" id="roiSub1Yr">vs Langganan Rp 1,8 jt/thn</div>
+            </div>
+            <div class="roi-metric accent-metric">
+              <div class="roi-metric-label">Hemat dalam 3 Tahun</div>
+              <div class="roi-metric-val" id="roiSave3Yr">Rp 4.550.000</div>
+              <div class="roi-metric-sub" id="roiSub3Yr">vs Langganan Rp 5,4 jt/3 thn</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-3">
+          <!-- Paket 1 -->
+          <article class="tier-card">
+            <div>
+              <div class="tier-title">Paket Mandiri</div>
+              <div class="tier-price">Rp 499.000 <span>/ sekali bayar</span></div>
+              <div class="tier-daily">≈ Rp 1.367 / hari di tahun ke-1 (lebih murah dari segelas es teh)</div>
+              <p class="tier-fit">Untuk pemilik toko yang ingin hemat dan menginput daftar barang sendiri.</p>
+              <ul class="tier-list">
+                <li>File aplikasi Akbar POS penuh (jalan tanpa internet)</li>
+                <li>Cetak struk Bluetooth 58mm &amp; 80mm</li>
+                <li>Harga grosir, potong stok repack &amp; kasbon</li>
+                <li>PIN Owner &amp; backup manual CSV / JSON</li>
+                <li>Panduan instalasi &amp; penggunaan</li>
+              </ul>
+            </div>
+            <div class="tier-foot">
+              <div class="tier-pay-line"><strong>Pembayaran:</strong> Tanpa DP. Lunas setelah aplikasi terpasang di perangkat Anda.</div>
+              <a href="#konsultasi" class="btn btn-outline" style="width: 100%;" onclick="pickPlan('Paket Mandiri (Rp 499.000)'); trackEvent('click_whatsapp_pricing', {plan:'mandiri'})">Pilih Paket Mandiri</a>
+            </div>
+          </article>
+
+          <!-- Paket 2 -->
+          <article class="tier-card popular">
+            <div>
+              <span class="pop-pill">Paket Lengkap Area Semarang</span>
+              <div class="tier-title">Paket Terima Beres</div>
+              <div class="tier-price">Rp 850.000 <span>/ sekali bayar</span></div>
+              <div class="tier-daily">≈ Rp 2.329 / hari di tahun ke-1 (seharga segelas es teh)</div>
+              <p class="tier-fit">Praktis untuk toko di Semarang: dibantu input produk awal, setting printer, dan training kasir.</p>
+              <ul class="tier-list">
+                <li>Semua fitur di Paket Mandiri</li>
+                <li>Bantu input produk awal toko</li>
+                <li>Setting &amp; uji printer Bluetooth di Semarang</li>
+                <li>Pendampingan singkat kasir &amp; admin</li>
+                <li>Garansi teknis 30 hari (lanjut per kasus)</li>
+              </ul>
+            </div>
+            <div class="tier-foot">
+              <div class="tier-pay-line"><strong>Pembayaran:</strong> Tanpa DP. Pelunasan setelah terpasang &amp; uji cetak struk berhasil.</div>
+              <a href="#konsultasi" class="btn btn-accent" style="width: 100%;" onclick="pickPlan('Paket Terima Beres Semarang (Rp 850.000)'); trackEvent('click_whatsapp_pricing', {plan:'terima_beres'})">Pilih Terima Beres</a>
+            </div>
+          </article>
+
+          <!-- Paket 3 -->
+          <article class="tier-card">
+            <div>
+              <div class="tier-title">Paket Custom / F&amp;B QR</div>
+              <div class="tier-price">Rp 1.450.000 <span>/ sekali bayar</span></div>
+              <div class="tier-daily">≈ Rp 3.973 / hari di tahun ke-1 (seharga segelas kopi susu)</div>
+              <p class="tier-fit">Untuk penyesuaian alur khusus toko/bengkel atau kedai/kafe dengan opsi Self-Order / QR Meja.</p>
+              <ul class="tier-list">
+                <li>Semua layanan di Paket Terima Beres</li>
+                <li>Penyesuaian alur &amp; tampilan khusus usaha</li>
+                <li>Opsi alur Self-Order / QR Meja (F&amp;B)</li>
+                <li>Uji coba alur kasir &amp; operasional bersama</li>
+                <li>Garansi teknis 30 hari (lanjut per kasus)</li>
+              </ul>
+            </div>
+            <div class="tier-foot">
+              <div class="tier-pay-line"><strong>Pembayaran:</strong> DP 30% (Rp 435.000) setelah spesifikasi disepakati; sisa 70% setelah terpasang.</div>
+              <a href="#konsultasi" class="btn btn-outline" style="width: 100%;" onclick="pickPlan('Paket Custom / F&B QR (Rp 1.450.000)'); trackEvent('click_whatsapp_pricing', {plan:'custom'})">Diskusi Paket Custom</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="backup-notice">
+          <strong>Penting — Penyimpanan Data di Browser:</strong> Karena bekerja tanpa server cloud berlangganan, seluruh data transaksi &amp; stok tersimpan di <strong>memori browser HP/tablet toko Anda</strong>. Biasakan melakukan <strong>Export Backup JSON/CSV rutin</strong> (harian atau mingguan) ke Google Drive atau WhatsApp pribadi agar data tetap aman jika ganti perangkat atau data browser terhapus.
+        </div>
+
+        <div class="hw-disclaimer">
+          <strong>Catatan Perangkat Keras:</strong> Seluruh harga paket di atas adalah <strong>biaya aplikasi &amp; jasa pemasangan/pendampingan, belum termasuk perangkat HP, tablet, maupun printer Bluetooth</strong>. Jika toko belum punya printer, kami bisa bantu rekomendasikan tipe yang sesuai anggaran Anda.
+        </div>
+
+        <!-- Compact Policies Accordion -->
+        <div class="policy-accordion" id="kebijakan">
+          <div class="policy-accordion-title">Informasi Usaha, Garansi &amp; Kebijakan Data</div>
+
+          <details>
+            <summary>Identitas Usaha &amp; Cakupan Wilayah Semarang</summary>
+            <div class="faq-ans">
+              <strong>Akbar POS Semarang</strong> dikelola langsung oleh pengembang aplikasi kasir UMKM berbasis di Kota Semarang (WhatsApp aktif: <strong>+62 881-2667-490</strong>, pukul 08.00 – 21.00 WIB). Layanan kunjungan demo &amp; pemasangan menjangkau seluruh kecamatan Kota Semarang: Ngaliyan, Semarang Barat, Semarang Utara, Semarang Tengah, Semarang Selatan, Semarang Timur, Banyumanik, Tembalang, Pedurungan, Genuk, Mijen, Gunungpati, Candisari, Gajahmungkur, Gayamsari, dan Tugu.
+            </div>
+          </details>
+
+          <details>
+            <summary>Syarat Garansi Teknis 30 Hari</summary>
+            <div class="faq-ans">
+              <ul>
+                <li><strong>Dicover:</strong> Perbaikan error/bug aplikasi, kendala koneksi cetak struk Bluetooth, dan bantuan pemulihan backup JSON (respon via WA/kunjungan dalam 1x24 jam).</li>
+                <li><strong>Tidak Dicover:</strong> Kerusakan fisik perangkat HP/tablet/printer, penggantian komponen hardware, penghapusan data browser tanpa backup, atau penambahan fitur baru di luar kesepakatan awal.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>Kebijakan Privasi, Keamanan Data &amp; Pembayaran</summary>
+            <div class="faq-ans">
+              Akbar POS tidak mengumpulkan, mengunggah, atau menjual data penjualan, harga modal, maupun catatan kasbon toko Anda ke server pihak ketiga. Untuk Paket Mandiri dan Terima Beres tidak ada uang muka (DP 0%); pelunasan dilakukan setelah aplikasi terpasang dan struk tercetak normal. Untuk Paket Custom, DP 30% dibayarkan setelah spesifikasi disepakati tertulis via WhatsApp.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="heading-faq">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Kompatibilitas Teknis &amp; FAQ</div>
+          <h2 id="heading-faq">Spesifikasi Perangkat, Printer Bluetooth &amp; Pertanyaan Umum</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>HP atau tablet Android minimal versi berapa agar aplikasi berjalan lancar?</summary>
+            <div class="faq-ans">
+              Direkomendasikan menggunakan HP atau tablet <strong>Android minimal versi 9.0 (Pie) ke atas</strong> dengan RAM minimal 3 GB dan browser <strong>Google Chrome versi terbaru</strong>. Layar 6 inci ke atas sudah nyaman dipakai, sementara tablet 8–11 inci memberikan tampilan katalog lebih lega untuk kasir tetap.
+            </div>
+          </details>
+
+          <details>
+            <summary>Printer Bluetooth apa saja yang kompatibel?</summary>
+            <div class="faq-ans">
+              Mendukung printer struk Bluetooth standar ukuran kertas <strong>58mm maupun 80mm</strong> (seperti Eppos, Panda, VSC, BellaV, Codeshop, atau Blueprint). Saat sesi demo atau pemasangan, koneksi Bluetooth dan tata letak struk langsung diuji pada printer toko Anda.
+            </div>
+          </details>
+
+          <details>
+            <summary>Bisa dipakai di HP dan tablet sekaligus (2 perangkat dalam 1 toko)?</summary>
+            <div class="faq-ans">
+              <strong>Bisa.</strong> Karena bekerja tanpa server cloud berlangganan, setiap perangkat menyimpan datanya di browser masing-masing. Anda dapat memasangnya di 1 perangkat meja kasir utama dan 1 perangkat cek owner dalam toko yang sama, dengan pemindahan data menggunakan fitur <strong>Export / Import file JSON</strong> (bukan sinkronisasi otomatis real-time).
+            </div>
+          </details>
+
+          <details>
+            <summary>Bagaimana langkah konkret backup &amp; restore data jika ganti perangkat?</summary>
+            <div class="faq-ans">
+              <strong>Cara Backup:</strong> Buka menu Pengaturan / Backup di dalam aplikasi → tekan <strong>Export Backup JSON</strong> (atau CSV untuk dibuka di Excel) → simpan file ke Google Drive atau WhatsApp pribadi owner.<br />
+              <strong>Cara Restore / Pindah Perangkat:</strong> Pasang aplikasi di HP/tablet baru → buka menu Backup → pilih <strong>Import File JSON</strong> → pilih file cadangan terakhir, dan seluruh daftar barang, stok, kasbon, serta riwayat transaksi langsung pulih.
+            </div>
+          </details>
+
+          <details>
+            <summary>Berapa lama proses pemasangan &amp; setting di toko?</summary>
+            <div class="faq-ans">
+              Instalasi aplikasi dan penyambungan printer Bluetooth memakan waktu sekitar <strong>45 – 90 menit</strong> di lokasi toko (termasuk simulasi transaksi bersama kasir). Jika daftar barang sudah disiapkan dalam catatan/Excel sebelum kunjungan, item awal bisa langsung dimasukkan agar toko siap pakai di hari yang sama.
+            </div>
+          </details>
+
+          <details>
+            <summary>Apakah mendukung pencatatan pembayaran QRIS &amp; transfer?</summary>
+            <div class="faq-ans">
+              <strong>Ya.</strong> Kasir dapat memilih metode bayar <strong>Tunai, QRIS, Transfer, atau Kasbon</strong> sehingga rekap omzet tunai vs non-tunai di akhir shift terpisah otomatis. Untuk pembayaran QRIS pelanggan, toko tetap menggunakan kode/standee QRIS statis milik toko sendiri tanpa potongan biaya tambahan dari aplikasi kasir.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="konsultasi" aria-labelledby="heading-konsultasi">
+      <div class="container">
+        <div class="wa-card" id="waCardBox">
+          <div class="wa-grid">
+            <div>
+              <div class="sec-kicker" style="color: #5eead4;">Jadwalkan Demo &amp; Konsultasi</div>
+              <h2 id="heading-konsultasi">Jadwalkan Demo di Toko Semarang atau Online</h2>
+              <p>
+                Lengkapi detail singkat di samping agar kami bisa menyiapkan file aplikasi yang sesuai dengan jenis usaha, kecamatan, dan perangkat Anda.
+              </p>
+              <div class="wa-sla-badge">
+                ● Biasanya dibalas &lt; 15 menit di jam kerja (08.00 – 21.00 WIB)
+              </div>
+              <div class="wa-meta">
+                <div><strong>WhatsApp Resmi:</strong> +62 881-2667-490</div>
+                <div><strong>Opsi Demo:</strong> Kunjungan ke Toko (Semarang) atau Video Call / Chat WA</div>
+                <div><strong>Biaya Demo:</strong> Gratis tanpa komitmen pembelian</div>
+              </div>
+            </div>
+
+            <div class="wa-form">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="fName">Nama / Nama Toko</label>
+                  <input type="text" id="fName" placeholder="Contoh: Bu Sari / Toko Berkah" oninput="syncWa()" />
+                </div>
+                <div class="field">
+                  <label for="fArea">Kecamatan / Area Semarang</label>
+                  <input type="text" id="fArea" placeholder="Contoh: Ngaliyan / Tembalang" oninput="syncWa()" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="fBiz">Jenis Usaha</label>
+                  <select id="fBiz" onchange="syncWa()">
+                    <option value="Toko Bahan Kue & Plastik">Toko Bahan Kue &amp; Plastik</option>
+                    <option value="Toko Kelontong / Sembako">Toko Kelontong / Sembako</option>
+                    <option value="Petshop & Pakan Hewan">Petshop &amp; Pakan Hewan</option>
+                    <option value="Bengkel Motor / Sparepart">Bengkel Motor / Sparepart</option>
+                    <option value="Kedai / Kafe F&B">Kedai / Kafe F&amp;B</option>
+                    <option value="Toko / UMKM Lainnya">Toko / UMKM Lainnya</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fDemoType">Metode Demo</label>
+                  <select id="fDemoType" onchange="syncWa()">
+                    <option value="Demo Langsung di Toko (Area Semarang)">Demo di Toko (Semarang)</option>
+                    <option value="Demo Online via WA / Video Call">Demo Online via WA</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="fDevice">HP/Tablet &amp; Printer (Opsional)</label>
+                  <input type="text" id="fDevice" placeholder="Contoh: Tablet Android + Eppos 58mm" oninput="syncWa()" />
+                </div>
+                <div class="field">
+                  <label for="fTime">Preferensi Hari / Jam (Opsional)</label>
+                  <input type="text" id="fTime" placeholder="Contoh: Besok jam 10 pagi" oninput="syncWa()" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="fPkg">Paket yang Diminati</label>
+                <select id="fPkg" onchange="syncWa()">
+                  <option value="Paket Terima Beres Semarang (Rp 850.000)">Paket Terima Beres Semarang (Rp 850.000)</option>
+                  <option value="Paket Mandiri (Rp 499.000)">Paket Mandiri (Rp 499.000)</option>
+                  <option value="Paket Custom / F&B QR (Rp 1.450.000 — DP 30%)">Paket Custom / F&amp;B QR (Rp 1.450.000 — DP 30%)</option>
+                  <option value="Cek Demo Terlebih Dahulu">Cek Demo Terlebih Dahulu</option>
+                </select>
+              </div>
+
+              <div class="wa-preview-header">
+                <span>Pratinjau Pesan WhatsApp:</span>
+                <button type="button" class="copy-wa-btn" id="copyWaBtn" onclick="copyWaMessage()">Salin pesan</button>
+              </div>
+              <div class="wa-msg-preview" id="waOutText"></div>
+              <a id="waOutLink" href="https://wa.me/628812667490" target="_blank" rel="noopener" class="btn btn-accent" style="width: 100%;" onclick="trackEvent('click_whatsapp_form', { biz: document.getElementById('fBiz').value })">Kirim Jadwal Demo ke WhatsApp</a>
+              <noscript>
+                <div class="noscript-wa">
+                  JavaScript tidak aktif di browser Anda. Silakan hubungi langsung WhatsApp resmi Akbar POS Semarang di <a href="https://wa.me/628812667490">+62 881-2667-490</a>.
+                </div>
+              </noscript>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="container">
+    <footer>
+      <div>© <span id="yrNow">2026</span> <strong>AKBAR POS SEMARANG</strong> — Layanan Kasir Jalan Tanpa Internet UMKM Semarang</div>
+      <div>WA: +62 881-2667-490 • Balas &lt; 15 Menit (08.00 – 21.00 WIB)</div>
+    </footer>
+  </div>
+
+  <div class="mobile-cta" aria-label="Aksi Cepat">
+    <button type="button" class="btn btn-primary" onclick="openAppDemo(mode, this)">Demo 4-Tab</button>
+    <a id="mWaLink" href="https://wa.me/628812667490" target="_blank" rel="noopener" class="btn btn-accent" onclick="trackEvent('click_whatsapp_sticky')">Chat WhatsApp</a>
+  </div>
+
+  <!-- Post-Demo Toast Prompt -->
+  <div class="toast-banner" id="postDemoToast" role="status" aria-live="polite">
+    <div class="toast-text" id="postDemoToastText">
+      Suka dengan simulasinya? Jadwalkan demo gratis di toko Anda atau via WA.
+    </div>
+    <a href="#konsultasi" class="btn btn-accent btn-sm" onclick="goFromToast()">Chat WA →</a>
+    <button type="button" class="toast-close" onclick="hideToast()" aria-label="Tutup pemberitahuan">✕</button>
+  </div>
+
+  <!-- Accessible Multi-Tab POS Simulation Modal (role="tab", focus trap, 13-14px text) -->
+  <div class="pos-modal-backdrop" id="posModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="pos-modal" id="posModalBox">
+      <div class="pm-topbar">
+        <div class="pm-brand">
+          <div class="pm-badge" id="pmBadge">BK</div>
+          <div>
+            <div class="pm-title" id="pmTitle">Simulasi Modul — Bahan Kue &amp; Plastik</div>
+            <div class="pm-sub" id="pmFileLabel">● TANPA INTERNET • Simulasi Interaktif 4-Tab</div>
+          </div>
+        </div>
+        <button type="button" class="pm-close" id="pmCloseBtn" onclick="closeAppDemo(true)">Tutup Simulasi ✕</button>
+      </div>
+
+      <!-- Sector Switcher -->
+      <nav class="pm-switcher" aria-label="Pilih Modul Usaha">
+        <button type="button" class="pm-sw-btn" data-app="kue" onclick="openAppDemo('kue')">Bahan Kue &amp; Plastik</button>
+        <button type="button" class="pm-sw-btn" data-app="sembako" onclick="openAppDemo('sembako')">Sembako &amp; Grosir</button>
+        <button type="button" class="pm-sw-btn" data-app="petshop" onclick="openAppDemo('petshop')">Pet Shop &amp; Grooming</button>
+        <button type="button" class="pm-sw-btn" data-app="bengkel" onclick="openAppDemo('bengkel')">Bengkel &amp; Service</button>
+        <button type="button" class="pm-sw-btn" data-app="fnb" onclick="openAppDemo('fnb')">Coffee Shop &amp; Barista</button>
+      </nav>
+
+      <!-- 4-Tab App Navigation with role="tab" -->
+      <div class="pm-app-tabs" role="tablist" aria-label="Menu Aplikasi POS">
+        <button type="button" role="tab" id="tabBtnKasir" aria-selected="true" aria-controls="pmViewKasir" class="pm-app-tab active" data-tab="kasir" onclick="switchPmTab('kasir')">1. Layar Kasir</button>
+        <button type="button" role="tab" id="tabBtnStok" aria-selected="false" aria-controls="pmViewStok" class="pm-app-tab" data-tab="stok" onclick="switchPmTab('stok')">2. Stok &amp; Repack</button>
+        <button type="button" role="tab" id="tabBtnKasbon" aria-selected="false" aria-controls="pmViewKasbon" class="pm-app-tab" data-tab="kasbon" onclick="switchPmTab('kasbon')">3. Buku Kasbon <span class="pm-tab-pill" id="pmKasbonBadge">1</span></button>
+        <button type="button" role="tab" id="tabBtnTutup" aria-selected="false" aria-controls="pmViewTutup" class="pm-app-tab" data-tab="tutup" onclick="switchPmTab('tutup')">4. Tutup Kas</button>
+      </div>
+
+      <div class="pm-scroll-area" id="pmScrollArea">
+        <!-- TAB 1: KASIR -->
+        <div class="pm-view active" id="pmViewKasir" role="tabpanel" aria-labelledby="tabBtnKasir">
+          <div class="pm-body">
+            <div class="pm-panel">
+              <div class="pm-panel-head">
+                <div class="pm-panel-title">Katalog Produk / Layanan</div>
+                <div class="pm-tier-group" id="pmTierGroup"></div>
+              </div>
+              <input type="search" class="pm-search-bar" id="pmSearchInput" placeholder="Cari nama barang / kategori..." oninput="renderPmProducts()" />
+              <div class="pm-prod-grid" id="pmProdGrid"></div>
+            </div>
+
+            <div class="pm-panel" id="pmCartSection">
+              <div class="pm-panel-head">
+                <div class="pm-panel-title">Keranjang &amp; Struk 58mm</div>
+                <div style="display:flex;gap:8px;align-items:center;">
+                  <button type="button" style="min-height:38px;padding:5px 10px;font-size:13px;color:var(--primary);font-weight:700;" onclick="simulatePrint()">Uji Cetak BT</button>
+                  <button type="button" style="min-height:38px;padding:5px 10px;font-size:13px;color:var(--accent);font-weight:700;" onclick="clearPmCart()">Reset</button>
+                </div>
+              </div>
+
+              <div class="pm-cart-list" id="pmCartList"></div>
+
+              <div class="pm-pay-row">
+                <button type="button" class="pm-pay-btn active" onclick="setPmPay('Tunai', this)">Tunai</button>
+                <button type="button" class="pm-pay-btn" onclick="setPmPay('QRIS Statis', this)">QRIS</button>
+                <button type="button" class="pm-pay-btn" onclick="setPmPay('Kasbon', this)">Kasbon</button>
+              </div>
+
+              <!-- Cash Calculator Box -->
+              <div class="pm-cash-box" id="pmCashBox">
+                <div class="pm-cash-quick">
+                  <button type="button" class="pm-quick-btn" onclick="setCashExact()">Uang Pas</button>
+                  <button type="button" class="pm-quick-btn" onclick="setCashAmount(50000)">Rp 50.000</button>
+                  <button type="button" class="pm-quick-btn" onclick="setCashAmount(100000)">Rp 100.000</button>
+                </div>
+                <div class="pm-cash-row">
+                  <label for="pmCashInput">Uang Diterima (Rp):</label>
+                  <input type="number" id="pmCashInput" min="0" step="1000" placeholder="0" oninput="onCashInput()" />
+                </div>
+                <div class="pm-change-line">
+                  <span>Kembalian:</span>
+                  <span class="pm-change-val" id="pmChangeVal">Rp 0</span>
+                </div>
+              </div>
+
+              <!-- Kasbon Name Box -->
+              <div class="pm-cash-box" id="pmKasbonInputBox" style="display:none;">
+                <div class="pm-cash-row">
+                  <label for="pmKasbonCustomer">Nama Pelanggan Kasbon:</label>
+                  <input type="text" id="pmKasbonCustomer" style="width:170px;text-align:left;font-weight:600;" value="Bu Rina (Langganan)" />
+                </div>
+              </div>
+
+              <div class="pm-receipt" id="pmReceipt"></div>
+
+              <div class="pm-completed-box" id="pmCompletedBox">
+                <div class="pm-completed-title" id="pmCompletedTitle">✓ Transaksi Lunas &amp; Stok Otomatis Terpotong</div>
+                <div class="pm-completed-desc" id="pmCompletedDesc">Cek tab Stok &amp; Repack, Buku Kasbon, atau Tutup Kas di atas untuk melihat data otomatis ter-update.</div>
+                <a href="#konsultasi" class="btn btn-accent btn-sm" style="width:100%;" onclick="orderFromModal(event)">Suka? Jadwalkan Demo →</a>
+              </div>
+
+              <div class="pm-footer-btns">
+                <button type="button" class="btn btn-primary btn-sm" onclick="completeModalTransaction()">Bayar &amp; Potong Stok</button>
+                <a href="#konsultasi" class="btn btn-outline btn-sm" onclick="orderFromModal(event)">Jadwalkan Demo Versi Ini</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: STOK & REPACK -->
+        <div class="pm-view" id="pmViewStok" role="tabpanel" aria-labelledby="tabBtnStok">
+          <div class="pm-sub-grid">
+            <div class="pm-list-card">
+              <div class="pm-panel-head">
+                <div class="pm-panel-title">Stok Barang Real-Time (Terpotong Otomatis)</div>
+              </div>
+              <div id="pmStockList"></div>
+            </div>
+
+            <div class="pm-list-card">
+              <div class="pm-panel-head">
+                <div class="pm-panel-title">Simulasi Pecah Stok Induk → Repack</div>
+              </div>
+              <p style="font-size:13.5px;color:var(--text-body);margin-bottom:14px;" id="pmRepackDesc">
+                Pecah 1 kemasan besar/karung gudang menjadi stok eceran siap jual di kasir dalam 1 ketukan.
+              </p>
+              <div style="background:var(--primary-soft);border:1px solid var(--primary-border);border-radius:var(--r-sm);padding:14px;margin-bottom:14px;">
+                <div style="font-weight:700;color:var(--primary);margin-bottom:4px;font-size:14px;" id="pmBulkStatus">Stok Gudang Induk: 10 Karung / Dus</div>
+                <div style="font-size:13px;color:var(--text-body);" id="pmBulkRule">1 Karung = +25 unit stok eceran</div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" style="width:100%;" onclick="runRepackAction()">Pecah 1 Stok Induk → Tambah Stok Eceran</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: BUKU KASBON -->
+        <div class="pm-view" id="pmViewKasbon" role="tabpanel" aria-labelledby="tabBtnKasbon">
+          <div class="pm-list-card">
+            <div class="pm-panel-head">
+              <div class="pm-panel-title">Catatan Piutang / Kasbon Pelanggan</div>
+              <span style="font-size:13px;color:var(--text-muted);">Pilih metode bayar "Kasbon" di Tab Kasir untuk menambah catatan baru</span>
+            </div>
+            <div id="pmKasbonList"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: TUTUP KAS -->
+        <div class="pm-view" id="pmViewTutup" role="tabpanel" aria-labelledby="tabBtnTutup">
+          <div class="pm-stat-cards" id="pmShiftStats"></div>
+          <div class="pm-list-card">
+            <div class="pm-panel-head">
+              <div class="pm-panel-title">Riwayat Transaksi Shift Ini</div>
+            </div>
+            <div id="pmTxLogList"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Sticky Cart Summary Bar inside Modal -->
+      <div class="pm-mobile-bar" id="pmMobileBar">
+        <div>
+          <div style="font-size:13px;color:#94a3b8;" id="pmMobileCartCount">1 item di keranjang</div>
+          <div style="font-weight:800;font-size:15px;color:#5eead4;" id="pmMobileCartTotal">Rp 11.500</div>
+        </div>
+        <button type="button" class="btn btn-accent btn-sm" onclick="scrollToModalCart()">Lihat Struk &amp; Bayar ↓</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("yrNow").textContent = new Date().getFullYear();
+
+    // Unified Analytics Tracker (GA4 gtag, Plausible, Cloudflare / Custom Event)
+    function trackEvent(eventName, params = {}) {
+      const payload = {
+        event: eventName,
+        timestamp: new Date().toISOString(),
+        ...params
+      };
+      window.dispatchEvent(new CustomEvent("akbar_pos_event", { detail: payload }));
+      if (typeof window.gtag === "function") {
+        window.gtag("event", eventName, params);
+      }
+      if (typeof window.plausible === "function") {
+        window.plausible(eventName, { props: params });
+      }
+      if (window.zaraz && typeof window.zaraz.track === "function") {
+        window.zaraz.track(eventName, params);
+      }
+    }
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+
+    function closeDrawer() {
+      mobileDrawer.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.textContent = "☰";
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Savings / ROI Calculator Logic
+    const ONE_TIME_PRICE = 850000;
+
+    function idr(n) {
+      return "Rp " + Number(n).toLocaleString("id-ID");
+    }
+
+    function calcSavings() {
+      const monthly = Number(document.getElementById("subRange").value);
+      const yr1Sub = monthly * 12;
+      const yr3Sub = monthly * 36;
+      const save1Yr = Math.max(0, yr1Sub - ONE_TIME_PRICE);
+      const save3Yr = Math.max(0, yr3Sub - ONE_TIME_PRICE);
+      const breakEvenMonth = Math.ceil(ONE_TIME_PRICE / monthly);
+
+      document.getElementById("subMonthlyText").textContent = `${idr(monthly)} / bulan`;
+      document.getElementById("roiBreakEven").textContent = `Bulan ke-${breakEvenMonth}`;
+      document.getElementById("roiSave1Yr").textContent = idr(save1Yr);
+      document.getElementById("roiSub1Yr").textContent = `vs Langganan ${idr(yr1Sub)}/thn`;
+      document.getElementById("roiSave3Yr").textContent = idr(save3Yr);
+      document.getElementById("roiSub3Yr").textContent = `vs Langganan ${idr(yr3Sub)}/3 thn`;
+    }
+
+    function setSubRate(amount, btn) {
+      document.getElementById("subRange").value = amount;
+      document.querySelectorAll(".roi-preset-btn").forEach((b) => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      calcSavings();
+      trackEvent("change_roi_calculator", { monthly_subscription: amount });
+    }
+
+    const DATA = {
+      kue: {
+        biz: "Toko Bahan Kue & Plastik",
+        store: "TOKO BAHAN KUE & PLASTIK • SEMARANG",
+        prod: "Tepung Terigu Repack 1 kg",
+        unit: "pack",
+        rule: "Eceran 1–4 pack • Grosir mulai 5 pack",
+        ecer: 11500,
+        grosir: 10500,
+        minGrosir: 5,
+        stock: (q) => `-${q} pack (-${q} kg stok karung)`,
+        slStok: (q) => `Stok: -${q} pack`
+      },
+      sembako: {
+        biz: "Toko Kelontong / Sembako",
+        store: "TOKO KELONTONG & SEMBAKO • SEMARANG",
+        prod: "Minyak Goreng Pouch 1L",
+        unit: "pcs",
+        rule: "Eceran 1–5 pcs • Grosir mulai 6 pcs",
+        ecer: 17000,
+        grosir: 16200,
+        minGrosir: 6,
+        stock: (q) => `-${q} pcs stok rak & gudang`,
+        slStok: (q) => `Stok: -${q} pcs`
+      },
+      petshop: {
+        biz: "Petshop & Pakan Hewan",
+        store: "PETSHOP & PAKAN HEWAN • SEMARANG",
+        prod: "Dry Food Repack 500g",
+        unit: "bks",
+        rule: "Eceran 1–2 bks • Grosir mulai 3 bks",
+        ecer: 24000,
+        grosir: 21500,
+        minGrosir: 3,
+        stock: (q) => `-${q} bks (potong stok sak induk)`,
+        slStok: (q) => `Stok: -${q} bks`
+      },
+      bengkel: {
+        biz: "Bengkel Motor / Sparepart",
+        store: "BENGKEL MOTOR & SPAREPART • SEMARANG",
+        prod: "Oli Mesin Matic 0.8L + Jasa",
+        unit: "paket",
+        rule: "Umum 1–2 paket • Rekanan/Ojol mulai 3 paket",
+        ecer: 58000,
+        grosir: 53000,
+        minGrosir: 3,
+        stock: (q) => `-${q} botol oli + tercatat jasa servis`,
+        slStok: (q) => `Stok Oli: -${q} btl`
+      },
+      fnb: {
+        biz: "Kedai / Kafe F&B",
+        store: "KEDAI & KAFE F&B • SEMARANG",
+        prod: "Paket Mie & Es Teh",
+        unit: "porsi",
+        rule: "Eceran 1–3 porsi • Paket mulai 4 porsi",
+        ecer: 19000,
+        grosir: 17500,
+        minGrosir: 4,
+        stock: (q) => `-${q} porsi tercatat di antrean dapur`,
+        slStok: (q) => `Qty: ${q} porsi`
+      }
+    };
+
+    const APP_DEMOS = {
+      kue: {
+        title: "AKBAR POS — Bahan Kue & Plastik",
+        biz: "Toko Bahan Kue & Plastik",
+        badge: "BK",
+        bulkLabel: "Karung Terigu 25kg",
+        bulkCount: 8,
+        bulkYield: 25,
+        targetItemId: "k1",
+        tiers: [
+          { id: "ecer", label: "Eceran" },
+          { id: "grosir", label: "Grosir" }
+        ],
+        items: [
+          { id: "k1", cat: "Tepung Repack", name: "Terigu Segitiga Repack 1kg", ecer: 11500, grosir: 10500, stockNum: 48, unit: "pack" },
+          { id: "k2", cat: "Mentega & Margarin", name: "Blue Band Repack 250g", ecer: 9500, grosir: 8500, stockNum: 32, unit: "bks" },
+          { id: "k3", cat: "Plastik Kemasan", name: "Plastik OPP 12x12 (100 lbr)", ecer: 8000, grosir: 7000, stockNum: 65, unit: "pak" },
+          { id: "k4", cat: "Cokelat & Topping", name: "Cokelat Batang Dark 250g", ecer: 18500, grosir: 17000, stockNum: 24, unit: "pcs" }
+        ]
+      },
+      sembako: {
+        title: "AKBAR POS — Sembako & Grosir",
+        biz: "Toko Kelontong / Sembako",
+        badge: "SB",
+        bulkLabel: "Karung Gula Pasir 50kg",
+        bulkCount: 6,
+        bulkYield: 50,
+        targetItemId: "s4",
+        tiers: [
+          { id: "ecer", label: "Ecer" },
+          { id: "warung", label: "Warung" },
+          { id: "grosir", label: "Grosir" }
+        ],
+        items: [
+          { id: "s1", cat: "Minyak & Gula", name: "Minyak Goreng Pouch 1L", ecer: 17000, warung: 16500, grosir: 16200, stockNum: 84, unit: "pcs" },
+          { id: "s2", cat: "Beras", name: "Beras Ramos 5kg", ecer: 72000, warung: 70000, grosir: 68500, stockNum: 25, unit: "sak" },
+          { id: "s3", cat: "Mie Instan", name: "Indomie Goreng (Bungkus)", ecer: 3200, warung: 3000, grosir: 2900, stockNum: 240, unit: "bks" },
+          { id: "s4", cat: "Gula Pasir", name: "Gula Curah Repack 1kg", ecer: 17500, warung: 17000, grosir: 16600, stockNum: 50, unit: "pack" }
+        ]
+      },
+      petshop: {
+        title: "AKBAR POS — Pet Shop & Grooming",
+        biz: "Petshop & Pakan Hewan",
+        badge: "PS",
+        bulkLabel: "Sak Induk Bolt Tuna 20kg",
+        bulkCount: 5,
+        bulkYield: 40,
+        targetItemId: "p1",
+        tiers: [
+          { id: "ecer", label: "Eceran" },
+          { id: "grosir", label: "Member / Grosir" }
+        ],
+        items: [
+          { id: "p1", cat: "Pakan Repack", name: "Bolt Tuna Repack 500g", ecer: 13000, grosir: 11800, stockNum: 38, unit: "bks" },
+          { id: "p2", cat: "Pasir Kucing", name: "Pasir Wangi Kopi 5 Liter", ecer: 28000, grosir: 25500, stockNum: 19, unit: "sak" },
+          { id: "p3", cat: "Jasa Grooming", name: "Grooming Sehat Kucing", ecer: 45000, grosir: 40000, stockNum: null, unit: "Jasa" },
+          { id: "p4", cat: "Vitamin", name: "Minyak Ikan Bulu (10 Kapsul)", ecer: 10000, grosir: 8500, stockNum: 60, unit: "pkt" }
+        ]
+      },
+      bengkel: {
+        title: "AKBAR BENGKEL — Smart POS & Service",
+        biz: "Bengkel Motor / Sparepart",
+        badge: "BG",
+        bulkLabel: "Dus Oli Matic (24 Botol)",
+        bulkCount: 4,
+        bulkYield: 24,
+        targetItemId: "b1",
+        tiers: [
+          { id: "ecer", label: "Umum" },
+          { id: "rekanan", label: "Rekanan" },
+          { id: "ojol", label: "Ojol" }
+        ],
+        items: [
+          { id: "b1", cat: "Oli Mesin", name: "Oli Matic 10W-30 0.8L", ecer: 48000, rekanan: 44000, ojol: 45000, stockNum: 34, unit: "btl" },
+          { id: "b2", cat: "Jasa Mekanik", name: "Jasa Ganti Oli & Cek Rem", ecer: 10000, rekanan: 8000, ojol: 8000, stockNum: null, unit: "Jasa" },
+          { id: "b3", cat: "Fast Moving", name: "Kampas Rem Depan Matic", ecer: 38000, rekanan: 34000, ojol: 35000, stockNum: 16, unit: "set" },
+          { id: "b4", cat: "Paket Bundling", name: "Servis Ringan + Oli Gardan", ecer: 55000, rekanan: 48000, ojol: 50000, stockNum: null, unit: "Paket" }
+        ]
+      },
+      fnb: {
+        title: "AKBAR COFFEE SHOP — Smart POS",
+        biz: "Kedai / Kafe F&B",
+        badge: "CS",
+        bulkLabel: "Gallon Susu & Biji Kopi (Batch)",
+        bulkCount: 5,
+        bulkYield: 30,
+        targetItemId: "f1",
+        tiers: [
+          { id: "ecer", label: "Dine-In" },
+          { id: "takeaway", label: "Takeaway" },
+          { id: "ojol", label: "Ojol" }
+        ],
+        items: [
+          { id: "f1", cat: "Signature Coffee", name: "Es Kopi Susu Gula Aren", ecer: 18000, takeaway: 18000, ojol: 22000, stockNum: 45, unit: "cup" },
+          { id: "f2", cat: "Non-Coffee", name: "Matcha Latte Ice", ecer: 20000, takeaway: 20000, ojol: 24000, stockNum: 30, unit: "cup" },
+          { id: "f3", cat: "Snack", name: "Kentang Goreng & Sosis", ecer: 16000, takeaway: 16000, ojol: 19500, stockNum: 25, unit: "porsi" },
+          { id: "f4", cat: "Tea Series", name: "Lychee Tea Jumbo", ecer: 14000, takeaway: 14000, ojol: 17000, stockNum: 40, unit: "cup" }
+        ]
+      }
+    };
+
+    let mode = "kue";
+    let qty = 1;
+
+    function paintSim() {
+      const d = DATA[mode];
+      const grosirAktif = qty >= d.minGrosir;
+      const hargaSatuan = grosirAktif ? d.grosir : d.ecer;
+      const total = hargaSatuan * qty;
+
+      document.getElementById("sQty").textContent = qty;
+      document.getElementById("sProd").textContent = d.prod;
+      document.getElementById("sRule").textContent = d.rule;
+      document.getElementById("sUnit").textContent =
+        `${idr(hargaSatuan)} / ${d.unit} (${grosirAktif ? "Grosir" : "Eceran"})`;
+      document.getElementById("sStock").textContent = d.stock(qty);
+
+      document.getElementById("slStore").textContent = d.store;
+      document.getElementById("slItem").textContent = `${d.prod} x${qty}`;
+      document.getElementById("slSub").textContent = idr(total);
+      document.getElementById("slTier").textContent = grosirAktif ? "Harga: Grosir" : "Harga: Eceran";
+      document.getElementById("slStok").textContent = d.slStok(qty);
+      document.getElementById("slTotal").textContent = idr(total);
+    }
+
+    function pickMode(key, btn) {
+      mode = key;
+      qty = 1;
+      document.querySelectorAll(".biz-pill").forEach((el) => el.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      paintSim();
+      trackEvent("switch_hero_simulator", { sector: key });
+    }
+
+    function changeQty(delta) {
+      qty = Math.max(1, qty + delta);
+      paintSim();
+      trackEvent("qty_change", { sector: mode, qty: qty });
+    }
+
+    function pulsePrintHero() {
+      const slip = document.getElementById("heroSlip");
+      slip.classList.remove("printed");
+      void slip.offsetWidth;
+      slip.classList.add("printed");
+      trackEvent("hero_print_preview", { sector: mode, qty: qty });
+      setTimeout(() => slip.classList.remove("printed"), 700);
+    }
+
+    function selectBizAndScroll(bizVal) {
+      const sel = document.getElementById("fBiz");
+      if (sel) sel.value = bizVal;
+      syncWa();
+    }
+
+    function pickPlan(planVal) {
+      const sel = document.getElementById("fPkg");
+      if (sel) sel.value = planVal;
+      syncWa();
+    }
+
+    function syncWa() {
+      const name = document.getElementById("fName").value.trim();
+      const area = document.getElementById("fArea").value.trim();
+      const biz = document.getElementById("fBiz").value;
+      const demoType = document.getElementById("fDemoType").value;
+      const device = document.getElementById("fDevice").value.trim();
+      const prefTime = document.getElementById("fTime").value.trim();
+      const pkg = document.getElementById("fPkg").value;
+
+      const introLine = name
+        ? `Halo Akbar POS Semarang, saya ${name} ingin menjadwalkan demo aplikasi kasir:`
+        : `Halo Akbar POS Semarang, saya (nama belum diisi) ingin menjadwalkan demo aplikasi kasir:`;
+
+      const lines = [
+        introLine,
+        `• Jenis Usaha: ${biz}`,
+        `• Area Semarang: ${area || "Kota Semarang"}`,
+        `• Metode Demo: ${demoType}`,
+        `• Paket Diminati: ${pkg}`
+      ];
+      if (device) lines.push(`• Perangkat / Printer: ${device}`);
+      if (prefTime) lines.push(`• Preferensi Waktu: ${prefTime}`);
+
+      const msg = lines.join("\n");
+      document.getElementById("waOutText").textContent = msg;
+      const waUrl = "https://wa.me/628812667490?text=" + encodeURIComponent(msg);
+      document.getElementById("waOutLink").href = waUrl;
+      document.getElementById("mWaLink").href = waUrl;
+    }
+
+    function copyWaMessage() {
+      const text = document.getElementById("waOutText").textContent;
+      const btn = document.getElementById("copyWaBtn");
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = "Tersalin ✓";
+        trackEvent("copy_wa_message");
+        setTimeout(() => { btn.textContent = "Salin pesan"; }, 2000);
+      }).catch(() => {
+        btn.textContent = "Pilih & salin teks";
+      });
+    }
+
+    /* Post-Demo Toast Helpers */
+    let toastTimer = null;
+    function showPostDemoToast(customText) {
+      const toast = document.getElementById("postDemoToast");
+      const textEl = document.getElementById("postDemoToastText");
+      if (textEl) {
+        textEl.textContent = customText || "Suka dengan simulasinya? Jadwalkan demo gratis di toko Anda atau via WA.";
+      }
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 7500);
+    }
+
+    function hideToast() {
+      document.getElementById("postDemoToast").classList.remove("show");
+    }
+
+    function goFromToast() {
+      hideToast();
+      highlightWaCard();
+      trackEvent("click_post_demo_toast");
+    }
+
+    function highlightWaCard() {
+      const card = document.getElementById("waCardBox");
+      if (!card) return;
+      card.classList.add("pulse-focus");
+      setTimeout(() => card.classList.remove("pulse-focus"), 1800);
+    }
+
+    /* Multi-Tab Interactive Module Modal Logic with Focus Trap */
+    let pmAppKey = "kue";
+    let pmActiveTab = "kasir";
+    let pmTier = "ecer";
+    let pmPay = "Tunai";
+    let pmCart = [];
+    let pmIsPaid = false;
+    let pmCashTendered = 0;
+    let lastFocusedElement = null;
+    let simState = {};
+
+    function ensureSimState(key) {
+      if (!simState[key]) {
+        const src = APP_DEMOS[key];
+        simState[key] = {
+          bulkCount: src.bulkCount,
+          items: src.items.map((it) => ({ ...it })),
+          kasbonList: [
+            { id: "kb1", name: "Pak Hendra (Langganan)", amount: 45000, time: "Kemarin", paid: false }
+          ],
+          txLog: [
+            { id: "TX-001", total: 68500, pay: "Tunai", time: "09:15" },
+            { id: "TX-002", total: 42000, pay: "QRIS Statis", time: "10:40" }
+          ]
+        };
+      }
+      return simState[key];
+    }
+
+    const modalBackdrop = document.getElementById("posModalBackdrop");
+    const modalBox = document.getElementById("posModalBox");
+
+    function openAppDemo(appKey, triggerEl) {
+      if (triggerEl) {
+        lastFocusedElement = triggerEl;
+      } else if (!modalBackdrop.classList.contains("open")) {
+        lastFocusedElement = document.activeElement;
+      }
+
+      pmAppKey = appKey || "kue";
+      const app = APP_DEMOS[pmAppKey];
+      const state = ensureSimState(pmAppKey);
+
+      pmTier = app.tiers[0].id;
+      pmPay = "Tunai";
+      pmIsPaid = false;
+      pmCart = [{ item: state.items[0], qty: 1 }];
+      pmCashTendered = getItemPrice(state.items[0]);
+
+      document.getElementById("pmBadge").textContent = app.badge;
+      document.getElementById("pmTitle").textContent = app.title;
+      document.getElementById("pmSearchInput").value = "";
+      document.getElementById("pmCompletedBox").classList.remove("show");
+      document.getElementById("pmReceipt").classList.remove("printed");
+
+      document.querySelectorAll(".pm-sw-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.app === pmAppKey);
+      });
+
+      document.querySelectorAll(".pm-pay-btn").forEach((b, idx) => {
+        b.classList.toggle("active", idx === 0);
+      });
+
+      document.getElementById("pmCashBox").style.display = "block";
+      document.getElementById("pmKasbonInputBox").style.display = "none";
+
+      switchPmTab("kasir");
+      renderPmTiers();
+      renderPmProducts();
+      renderPmCart();
+      renderSecondaryTabs();
+
+      const wasClosed = !modalBackdrop.classList.contains("open");
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+
+      if (wasClosed) {
+        document.getElementById("pmCloseBtn").focus();
+      }
+      trackEvent("open_module_simulation", { module: pmAppKey });
+    }
+
+    function switchPmTab(tabName) {
+      pmActiveTab = tabName;
+      document.querySelectorAll(".pm-app-tab").forEach((t) => {
+        const isActive = t.dataset.tab === tabName;
+        t.classList.toggle("active", isActive);
+        t.setAttribute("aria-selected", String(isActive));
+      });
+      document.getElementById("pmViewKasir").classList.toggle("active", tabName === "kasir");
+      document.getElementById("pmViewStok").classList.toggle("active", tabName === "stok");
+      document.getElementById("pmViewKasbon").classList.toggle("active", tabName === "kasbon");
+      document.getElementById("pmViewTutup").classList.toggle("active", tabName === "tutup");
+
+      const mobBar = document.getElementById("pmMobileBar");
+      if (tabName === "kasir" && pmCart.length > 0) {
+        mobBar.classList.add("visible");
+      } else {
+        mobBar.classList.remove("visible");
+      }
+      renderSecondaryTabs();
+    }
+
+    function scrollToModalCart() {
+      const target = document.getElementById("pmCartSection");
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function closeAppDemo(showNextStepToast = true) {
+      modalBackdrop.classList.remove("open");
+      document.body.style.overflow = "";
+      if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+        lastFocusedElement.focus();
+      }
+      if (showNextStepToast) {
+        showPostDemoToast();
+      }
+    }
+
+    modalBackdrop.addEventListener("click", (e) => {
+      if (e.target.id === "posModalBackdrop") closeAppDemo(true);
+    });
+
+    // Keyboard Escape + Focus Trap inside Modal
+    document.addEventListener("keydown", (e) => {
+      if (!modalBackdrop.classList.contains("open")) return;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeAppDemo(true);
+        return;
+      }
+      if (e.key === "Tab") {
+        const focusable = Array.from(modalBox.querySelectorAll(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )).filter((el) => el.offsetParent !== null);
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first || !modalBox.contains(document.activeElement)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else {
+          if (document.activeElement === last || !modalBox.contains(document.activeElement)) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      }
+    });
+
+    function renderPmTiers() {
+      const app = APP_DEMOS[pmAppKey];
+      const wrap = document.getElementById("pmTierGroup");
+      wrap.innerHTML = app.tiers.map((t) =>
+        `<button type="button" class="pm-tier-btn ${t.id === pmTier ? "active" : ""}" onclick="setPmTier('${t.id}')">${t.label}</button>`
+      ).join("");
+    }
+
+    function setPmTier(tierId) {
+      pmTier = tierId;
+      pmIsPaid = false;
+      document.getElementById("pmCompletedBox").classList.remove("show");
+      document.getElementById("pmReceipt").classList.remove("printed");
+      renderPmTiers();
+      renderPmProducts();
+      pmCashTendered = getModalTotal();
+      renderPmCart();
+    }
+
+    function getItemPrice(item) {
+      return item[pmTier] !== undefined ? item[pmTier] : item.ecer;
+    }
+
+    function renderPmProducts() {
+      const state = ensureSimState(pmAppKey);
+      const query = (document.getElementById("pmSearchInput").value || "").toLowerCase().trim();
+      const grid = document.getElementById("pmProdGrid");
+
+      const filtered = state.items.filter((it) =>
+        it.name.toLowerCase().includes(query) || it.cat.toLowerCase().includes(query)
+      );
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div style="grid-column:span 2;padding:18px;text-align:center;color:var(--text-muted);font-size:14px;">Barang "${query}" tidak ditemukan.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((it) => {
+        const price = getItemPrice(it);
+        const stockLabel = it.stockNum !== null ? `Stok: ${it.stockNum} ${it.unit}` : it.unit;
+        return `
+          <button type="button" class="pm-item-btn" onclick="addPmItem('${it.id}')">
+            <div>
+              <div class="pm-item-cat">${it.cat}</div>
+              <div class="pm-item-name">${it.name}</div>
+            </div>
+            <div class="pm-item-meta">
+              <span class="pm-item-price">${idr(price)}</span>
+              <span class="pm-item-stock">${stockLabel}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function addPmItem(itemId) {
+      const state = ensureSimState(pmAppKey);
+      const foundItem = state.items.find((x) => x.id === itemId);
+      if (!foundItem) return;
+      const existing = pmCart.find((c) => c.item.id === itemId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        pmCart.push({ item: foundItem, qty: 1 });
+      }
+      pmIsPaid = false;
+      pmCashTendered = getModalTotal();
+      document.getElementById("pmCompletedBox").classList.remove("show");
+      document.getElementById("pmReceipt").classList.remove("printed");
+      renderPmCart();
+    }
+
+    function updatePmQty(itemId, delta) {
+      const idx = pmCart.findIndex((c) => c.item.id === itemId);
+      if (idx === -1) return;
+      pmCart[idx].qty += delta;
+      if (pmCart[idx].qty <= 0) {
+        pmCart.splice(idx, 1);
+      }
+      pmIsPaid = false;
+      pmCashTendered = getModalTotal();
+      document.getElementById("pmCompletedBox").classList.remove("show");
+      document.getElementById("pmReceipt").classList.remove("printed");
+      renderPmCart();
+    }
+
+    function clearPmCart() {
+      pmCart = [];
+      pmIsPaid = false;
+      pmCashTendered = 0;
+      document.getElementById("pmCompletedBox").classList.remove("show");
+      document.getElementById("pmReceipt").classList.remove("printed");
+      renderPmCart();
+    }
+
+    function setPmPay(payMethod, btn) {
+      pmPay = payMethod;
+      document.querySelectorAll(".pm-pay-btn").forEach((b) => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+
+      document.getElementById("pmCashBox").style.display = payMethod === "Tunai" ? "block" : "none";
+      document.getElementById("pmKasbonInputBox").style.display = payMethod === "Kasbon" ? "block" : "none";
+      renderPmCart();
+    }
+
+    function setCashExact() {
+      pmCashTendered = getModalTotal();
+      renderPmCart();
+    }
+
+    function setCashAmount(val) {
+      pmCashTendered = val;
+      renderPmCart();
+    }
+
+    function onCashInput() {
+      pmCashTendered = Number(document.getElementById("pmCashInput").value) || 0;
+      updateChangeDisplay();
+    }
+
+    function updateChangeDisplay() {
+      const total = getModalTotal();
+      const change = Math.max(0, pmCashTendered - total);
+      document.getElementById("pmChangeVal").textContent = idr(change);
+    }
+
+    function getModalTotal() {
+      return pmCart.reduce((acc, c) => acc + getItemPrice(c.item) * c.qty, 0);
+    }
+
+    function renderPmCart() {
+      const app = APP_DEMOS[pmAppKey];
+      const tierObj = app.tiers.find((t) => t.id === pmTier);
+      const tierLabel = tierObj ? tierObj.label : "Eceran";
+      const listEl = document.getElementById("pmCartList");
+      const receiptEl = document.getElementById("pmReceipt");
+      const mobBar = document.getElementById("pmMobileBar");
+
+      if (pmCart.length === 0) {
+        mobBar.classList.remove("visible");
+        document.getElementById("pmCashInput").value = 0;
+        document.getElementById("pmChangeVal").textContent = "Rp 0";
+        listEl.innerHTML = `<div style="font-size:13.5px;color:var(--text-muted);text-align:center;padding:12px;">Keranjang kosong. Ketuk produk di sebelah kiri untuk simulasi transaksi.</div>`;
+        receiptEl.innerHTML = `
+          <div style="text-align:center;font-weight:700;">${app.title.toUpperCase()}</div>
+          <div style="text-align:center;font-size:13px;">MODE: ${tierLabel.toUpperCase()} • BAYAR: ${pmPay.toUpperCase()}</div>
+          <div style="border-top:1px dashed #94a3b8;margin:6px 0;"></div>
+          <div style="text-align:center;color:var(--text-muted);">Belum ada item dipilih</div>
+        `;
+        return;
+      }
+
+      const total = getModalTotal();
+      const totalQty = pmCart.reduce((sum, c) => sum + c.qty, 0);
+      document.getElementById("pmMobileCartCount").textContent = `${totalQty} item di keranjang`;
+      document.getElementById("pmMobileCartTotal").textContent = idr(total);
+      if (pmActiveTab === "kasir") {
+        mobBar.classList.add("visible");
+      }
+
+      document.getElementById("pmCashInput").value = pmCashTendered;
+      updateChangeDisplay();
+
+      listEl.innerHTML = pmCart.map((c) => {
+        const unitPrice = getItemPrice(c.item);
+        const sub = unitPrice * c.qty;
+        return `
+          <div class="pm-cart-row">
+            <div>
+              <div style="font-weight:700;">${c.item.name}</div>
+              <div style="font-size:13px;color:var(--text-muted);">${idr(unitPrice)} x ${c.qty} = <strong>${idr(sub)}</strong></div>
+            </div>
+            <div class="pm-qty-ctrl">
+              <button type="button" aria-label="Kurangi ${c.item.name}" onclick="updatePmQty('${c.item.id}', -1)">−</button>
+              <span style="font-weight:700;min-width:20px;text-align:center;">${c.qty}</span>
+              <button type="button" aria-label="Tambah ${c.item.name}" onclick="updatePmQty('${c.item.id}', 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const lines = pmCart.map((c) => {
+        const sub = getItemPrice(c.item) * c.qty;
+        return `<div style="display:flex;justify-content:space-between;gap:6px;"><span>${c.item.name} x${c.qty}</span><span style="flex-shrink:0;">${idr(sub)}</span></div>`;
+      }).join("");
+
+      const cashLines = pmPay === "Tunai"
+        ? `<div style="display:flex;justify-content:space-between;"><span>TUNAI</span><span>${idr(pmCashTendered)}</span></div>
+           <div style="display:flex;justify-content:space-between;"><span>KEMBALI</span><span>${idr(Math.max(0, pmCashTendered - total))}</span></div>`
+        : "";
+
+      const statusBadge = pmIsPaid
+        ? `<div style="text-align:center;margin-top:6px;font-weight:700;color:var(--primary);">STATUS: ${pmPay === "Kasbon" ? "TERCATAT KASBON" : "LUNAS"} (${pmPay.toUpperCase()})</div>`
+        : `<div style="text-align:center;margin-top:6px;font-size:13px;color:var(--text-muted);">Siap Cetak Bluetooth 58mm / 80mm</div>`;
+
+      receiptEl.innerHTML = `
+        <div style="text-align:center;font-weight:700;">${app.title.toUpperCase()}</div>
+        <div style="text-align:center;font-size:13px;">MODE: ${tierLabel.toUpperCase()} • BAYAR: ${pmPay.toUpperCase()}</div>
+        <div style="border-top:1px dashed #94a3b8;margin:6px 0;"></div>
+        ${lines}
+        <div style="border-top:1px dashed #94a3b8;margin:6px 0;"></div>
+        <div style="display:flex;justify-content:space-between;font-weight:700;"><span>TOTAL</span><span>${idr(total)}</span></div>
+        ${cashLines}
+        ${statusBadge}
+      `;
+    }
+
+    function simulatePrint() {
+      const receiptEl = document.getElementById("pmReceipt");
+      if (!receiptEl) return;
+      receiptEl.classList.remove("printed");
+      void receiptEl.offsetWidth;
+      receiptEl.classList.add("printed");
+      trackEvent("simulate_modal_print", { module: pmAppKey });
+      showPostDemoToast("Simulasi cetak struk Bluetooth 58mm berhasil!");
+    }
+
+    function completeModalTransaction() {
+      const state = ensureSimState(pmAppKey);
+      if (pmCart.length === 0) {
+        pmCart = [{ item: state.items[0], qty: 1 }];
+        pmCashTendered = getModalTotal();
+      }
+      const total = getModalTotal();
+
+      pmCart.forEach((c) => {
+        const target = state.items.find((x) => x.id === c.item.id);
+        if (target && target.stockNum !== null) {
+          target.stockNum = Math.max(0, target.stockNum - c.qty);
+        }
+      });
+
+      const nowStr = new Date().toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
+      if (pmPay === "Kasbon") {
+        const custName = (document.getElementById("pmKasbonCustomer").value || "Pelanggan Toko").trim();
+        state.kasbonList.unshift({
+          id: "kb-" + Date.now(),
+          name: custName,
+          amount: total,
+          time: "Baru saja (" + nowStr + ")",
+          paid: false
+        });
+      }
+
+      state.txLog.unshift({
+        id: "TX-00" + (state.txLog.length + 1),
+        total: total,
+        pay: pmPay,
+        time: nowStr
+      });
+
+      pmIsPaid = true;
+      renderPmProducts();
+      renderPmCart();
+      renderSecondaryTabs();
+
+      const receiptEl = document.getElementById("pmReceipt");
+      const completedBox = document.getElementById("pmCompletedBox");
+      document.getElementById("pmCompletedTitle").textContent =
+        pmPay === "Kasbon"
+          ? "✓ Kasbon Dicatat & Stok Barang Terpotong"
+          : "✓ Transaksi Lunas & Stok Otomatis Terpotong";
+
+      receiptEl.classList.remove("printed");
+      void receiptEl.offsetWidth;
+      receiptEl.classList.add("printed");
+      completedBox.classList.add("show");
+      trackEvent("complete_modal_transaction", { module: pmAppKey, total: total, payment: pmPay });
+    }
+
+    function runRepackAction() {
+      const app = APP_DEMOS[pmAppKey];
+      const state = ensureSimState(pmAppKey);
+      if (state.bulkCount <= 0) {
+        showPostDemoToast("Stok gudang induk demo habis.");
+        return;
+      }
+      state.bulkCount -= 1;
+      const target = state.items.find((x) => x.id === app.targetItemId);
+      if (target && target.stockNum !== null) {
+        target.stockNum += app.bulkYield;
+      }
+      renderPmProducts();
+      renderSecondaryTabs();
+      showPostDemoToast(`1 ${app.bulkLabel} dipecah menjadi +${app.bulkYield} ${target ? target.unit : "unit"} stok eceran!`);
+    }
+
+    function markKasbonPaid(kbId) {
+      const state = ensureSimState(pmAppKey);
+      const item = state.kasbonList.find((k) => k.id === kbId);
+      if (item && !item.paid) {
+        item.paid = true;
+        state.txLog.unshift({
+          id: "PELUNASAN",
+          total: item.amount,
+          pay: "Tunai (Pelunasan Kasbon)",
+          time: "Baru saja"
+        });
+        renderSecondaryTabs();
+        showPostDemoToast(`Kasbon ${item.name} ditandai LUNAS!`);
+      }
+    }
+
+    function renderSecondaryTabs() {
+      const app = APP_DEMOS[pmAppKey];
+      const state = ensureSimState(pmAppKey);
+
+      const unpaidCount = state.kasbonList.filter((k) => !k.paid).length;
+      document.getElementById("pmKasbonBadge").textContent = unpaidCount;
+
+      const stockListEl = document.getElementById("pmStockList");
+      if (stockListEl) {
+        stockListEl.innerHTML = state.items.map((it) => {
+          const val = it.stockNum !== null ? `${it.stockNum} ${it.unit}` : `Layanan (${it.unit})`;
+          return `
+            <div class="pm-list-row">
+              <div>
+                <div style="font-weight:700;">${it.name}</div>
+                <div style="font-size:13px;color:var(--text-muted);">${it.cat}</div>
+              </div>
+              <span style="font-weight:700;color:var(--primary);">${val}</span>
+            </div>
+          `;
+        }).join("");
+
+        document.getElementById("pmBulkStatus").textContent = `Stok Gudang Induk: ${state.bulkCount} unit (${app.bulkLabel})`;
+        document.getElementById("pmBulkRule").textContent = `Konversi otomatis: 1 unit induk = +${app.bulkYield} stok eceran siap jual`;
+      }
+
+      const kasbonListEl = document.getElementById("pmKasbonList");
+      if (kasbonListEl) {
+        kasbonListEl.innerHTML = state.kasbonList.map((k) => `
+          <div class="pm-list-row">
+            <div>
+              <div style="font-weight:700;">${k.name}</div>
+              <div style="font-size:13px;color:var(--text-muted);">${k.time} • <strong>${idr(k.amount)}</strong></div>
+            </div>
+            ${k.paid
+              ? `<span style="color:var(--primary);font-weight:700;font-size:13.5px;">✓ LUNAS</span>`
+              : `<button type="button" class="btn btn-outline btn-sm" onclick="markKasbonPaid('${k.id}')">Tandai Lunas</button>`
+            }
+          </div>
+        `).join("");
+      }
+
+      const statsEl = document.getElementById("pmShiftStats");
+      const txLogEl = document.getElementById("pmTxLogList");
+      if (statsEl && txLogEl) {
+        let tunai = 0, qris = 0, kasbon = 0;
+        state.txLog.forEach((tx) => {
+          if (tx.pay.includes("Tunai")) tunai += tx.total;
+          else if (tx.pay.includes("QRIS")) qris += tx.total;
+          else if (tx.pay.includes("Kasbon")) kasbon += tx.total;
+        });
+        const omzet = tunai + qris + kasbon;
+
+        statsEl.innerHTML = `
+          <div class="pm-stat-card">
+            <div class="pm-stat-lbl">Total Omzet Shift</div>
+            <div class="pm-stat-val" style="color:var(--primary);">${idr(omzet)}</div>
+          </div>
+          <div class="pm-stat-card">
+            <div class="pm-stat-lbl">Kas Tunai Laci</div>
+            <div class="pm-stat-val">${idr(tunai)}</div>
+          </div>
+          <div class="pm-stat-card">
+            <div class="pm-stat-lbl">Non-Tunai (QRIS)</div>
+            <div class="pm-stat-val">${idr(qris)}</div>
+          </div>
+          <div class="pm-stat-card">
+            <div class="pm-stat-lbl">Piutang Kasbon</div>
+            <div class="pm-stat-val" style="color:var(--accent);">${idr(kasbon)}</div>
+          </div>
+        `;
+
+        txLogEl.innerHTML = state.txLog.map((tx) => `
+          <div class="pm-list-row">
+            <div>
+              <strong>${tx.id}</strong> • <span style="color:var(--text-muted);">${tx.time}</span>
+              <div style="font-size:13px;color:var(--text-muted);">Metode: ${tx.pay}</div>
+            </div>
+            <div style="font-weight:700;">${idr(tx.total)}</div>
+          </div>
+        `).join("");
+      }
+    }
+
+    function orderFromModal(e) {
+      if (e) e.preventDefault();
+      const app = APP_DEMOS[pmAppKey];
+      trackEvent("click_order_from_modal", { module: pmAppKey });
+      selectBizAndScroll(app.biz);
+      closeAppDemo(false);
+      const target = document.getElementById("konsultasi");
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+        highlightWaCard();
+      }
+    }
+
+    paintSim();
+    calcSavings();
+    syncWa();
+  </script>
+</body>
+</html>
